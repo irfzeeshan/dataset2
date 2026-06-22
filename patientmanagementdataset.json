@@ -1,0 +1,2213 @@
+{
+  "Patient_1": {
+    "Demographics": {
+      "Name": "John Smith",
+      "Age": 34,
+      "Gender": "Male",
+      "Contact": "+1-202-555-0147",
+      "Address": "45 Green Street, New York, USA"
+    },
+    "Visits": [
+      {
+        "Visit_ID": 1,
+        "Date": "2025-01-15",
+        "Symptom_History": "Fever, headache, mild cough",
+        "Consent_Log": "Patient consented to store and use medical data.",
+        "Agent_Query_Log": "Agent retrieved fact sheet on influenza."
+      },
+      {
+        "Visit_ID": 2,
+        "Date": "2025-02-20",
+        "Symptom_History": "Sore throat, mild fever",
+        "Consent_Log": "Consent verified from previous visit.",
+        "Agent_Query_Log": "Agent provided home care advice and when to seek follow-up."
+      },
+      {
+        "Visit_ID": 3,
+        "Date": "2025-03-10",
+        "Symptom_History": "No symptoms, follow-up checkup",
+        "Consent_Log": "No change in consent.",
+        "Agent_Query_Log": "Agent confirmed recovery and no further action needed."
+      }
+    ]
+  },
+  "Patient_2": {
+    "Demographics": {
+      "Name": "Maria Lopez",
+      "Age": 28,
+      "Gender": "Female",
+      "Contact": "+1-202-555-0183",
+      "Address": "77 Sunset Blvd, Los Angeles, USA"
+    },
+    "Visits": [
+      {
+        "Visit_ID": 1,
+        "Date": "2025-02-05",
+        "Symptom_History": "Stomach pain, nausea",
+        "Consent_Log": "Patient consented to store and share data for diagnosis.",
+        "Agent_Query_Log": "Agent retrieved fact sheet on food poisoning."
+      },
+      {
+        "Visit_ID": 2,
+        "Date": "2025-04-18",
+        "Symptom_History": "Follow-up for improved symptoms",
+        "Consent_Log": "No changes in consent.",
+        "Agent_Query_Log": "Agent confirmed improvement and closed case."
+      }
+    ]
+  },
+  "Patient_3": {
+    "Demographics": {
+      "Name": "Ahmed Khan",
+      "Age": 45,
+      "Gender": "Male",
+      "Contact": "+44-20-555-0199",
+      "Address": "12 Baker Street, London, UK"
+    },
+    "Visits": [
+      {
+        "Visit_ID": 1,
+        "Date": "2025-03-12",
+        "Symptom_History": "Persistent cough, chest discomfort",
+        "Consent_Log": "Patient consented to medical data storage and retrieval.",
+        "Agent_Query_Log": "Agent retrieved TB screening guidelines."
+      }
+    ]
+  },
+  "Patient_4": {
+    "Demographics": {
+      "Name": "Emily Davis",
+      "Age": 39,
+      "Gender": "Female",
+      "Contact": "+1-303-555-0124",
+      "Address": "25 Oak Avenue, Denver, USA"
+    },
+    "Visits": [
+      {
+        "Visit_ID": 1,
+        "Date": "2025-01-21",
+        "Symptom_History": "High fever, rash",
+        "Consent_Log": "Consent recorded for infectious disease data use.",
+        "Agent_Query_Log": "Agent retrieved measles fact sheet."
+      },
+      {
+        "Visit_ID": 2,
+        "Date": "2025-02-14",
+        "Symptom_History": "Fever reduced, mild rash remains",
+        "Consent_Log": "Consent confirmed.",
+        "Agent_Query_Log": "Agent advised completion of recovery period."
+      },
+      {
+        "Visit_ID": 3,
+        "Date": "2025-04-02",
+        "Symptom_History": "Full recovery confirmed",
+        "Consent_Log": "Consent unchanged.",
+        "Agent_Query_Log": "Agent closed medical record for this episode."
+      },
+      {
+        "Visit_ID": 4,
+        "Date": "2025-05-10",
+        "Symptom_History": "Mild seasonal allergies",
+        "Consent_Log": "Consent confirmed.",
+        "Agent_Query_Log": "Agent retrieved allergy management tips."
+      }
+    ]
+  },
+  "Patient_5": {
+    "Demographics": {
+      "Name": "Michael Brown",
+      "Age": 50,
+      "Gender": "Male",
+      "Contact": "+1-415-555-0172",
+      "Address": "88 Market Street, San Francisco, USA"
+    },
+    "Visits": [
+      {
+        "Visit_ID": 1,
+        "Date": "2025-03-08",
+        "Symptom_History": "Back pain, muscle stiffness",
+        "Consent_Log": "Consent recorded.",
+        "Agent_Query_Log": "Agent retrieved exercises for lower back pain."
+      },
+      {
+        "Visit_ID": 2,
+        "Date": "2025-04-15",
+        "Symptom_History": "Pain improved, occasional stiffness",
+        "Consent_Log": "Consent unchanged.",
+        "Agent_Query_Log": "Agent advised continued physiotherapy."
+      }
+    ]
+  },
+  "Patient_6": {
+    "Demographics": {
+      "Name": "Sophia Martinez",
+      "Age": 31,
+      "Gender": "Female",
+      "Contact": "+34-91-555-0137",
+      "Address": "5 Plaza Mayor, Madrid, Spain"
+    },
+    "Visits": [
+      {
+        "Visit_ID": 1,
+        "Date": "2025-02-12",
+        "Symptom_History": "Headache, dizziness",
+        "Consent_Log": "Consent given for data use.",
+        "Agent_Query_Log": "Agent retrieved migraine treatment guidelines."
+      }
+    ]
+  },
+  "Patient_7": {
+    "Demographics": {
+      "Name": "David Wilson",
+      "Age": 42,
+      "Gender": "Male",
+      "Contact": "+1-646-555-0194",
+      "Address": "120 Park Avenue, New York, USA"
+    },
+    "Visits": [
+      {
+        "Visit_ID": 1,
+        "Date": "2025-03-01",
+        "Symptom_History": "Fatigue, mild fever",
+        "Consent_Log": "Consent provided.",
+        "Agent_Query_Log": "Agent retrieved anemia fact sheet."
+      },
+      {
+        "Visit_ID": 2,
+        "Date": "2025-05-06",
+        "Symptom_History": "Follow-up, fatigue reduced",
+        "Consent_Log": "Consent confirmed.",
+        "Agent_Query_Log": "Agent confirmed improved iron levels."
+      },
+      {
+        "Visit_ID": 3,
+        "Date": "2025-06-01",
+        "Symptom_History": "Routine check-up",
+        "Consent_Log": "Consent unchanged.",
+        "Agent_Query_Log": "Agent found no new health concerns."
+      }
+    ]
+  },
+  "Patient_8": {
+    "Demographics": {
+      "Name": "Olivia Johnson",
+      "Age": 37,
+      "Gender": "Female",
+      "Contact": "+1-702-555-0165",
+      "Address": "9 Desert Road, Las Vegas, USA"
+    },
+    "Visits": [
+      {
+        "Visit_ID": 1,
+        "Date": "2025-01-29",
+        "Symptom_History": "Dry cough, mild shortness of breath",
+        "Consent_Log": "Consent given.",
+        "Agent_Query_Log": "Agent retrieved asthma management guide."
+      },
+      {
+        "Visit_ID": 2,
+        "Date": "2025-03-21",
+        "Symptom_History": "Symptoms improved",
+        "Consent_Log": "Consent unchanged.",
+        "Agent_Query_Log": "Agent confirmed stability and advised maintenance therapy."
+      }
+    ]
+  },
+  "Patient_9": {
+    "Demographics": {
+      "Name": "William Taylor",
+      "Age": 29,
+      "Gender": "Male",
+      "Contact": "+1-512-555-0181",
+      "Address": "16 River Street, Austin, USA"
+    },
+    "Visits": [
+      {
+        "Visit_ID": 1,
+        "Date": "2025-02-25",
+        "Symptom_History": "Vomiting, diarrhea",
+        "Consent_Log": "Consent recorded.",
+        "Agent_Query_Log": "Agent retrieved cholera fact sheet."
+      }
+    ]
+  },
+  "Patient_10": {
+    "Demographics": {
+      "Name": "Hannah White",
+      "Age": 54,
+      "Gender": "Female",
+      "Contact": "+1-904-555-0119",
+      "Address": "34 Palm Street, Miami, USA"
+    },
+    "Visits": [
+      {
+        "Visit_ID": 1,
+        "Date": "2025-01-11",
+        "Symptom_History": "Joint pain, swelling",
+        "Consent_Log": "Consent provided.",
+        "Agent_Query_Log": "Agent retrieved arthritis treatment plan."
+      },
+      {
+        "Visit_ID": 2,
+        "Date": "2025-04-19",
+        "Symptom_History": "Pain reduced, stiffness persists",
+        "Consent_Log": "Consent confirmed.",
+        "Agent_Query_Log": "Agent advised exercise and anti-inflammatory medication."
+      }
+    ]
+  },
+  "Patient_11": {
+    "Demographics": {
+      "Name": "Patient 11",
+      "Age": 0,
+      "Gender": "NA",
+      "Contact": "",
+      "Address": ""
+    },
+    "Visits": [
+      {
+        "Visit_ID": 1,
+        "Date": "2025-08-09 00:35:58",
+        "Symptom_History": "High fever, stiff neck, severe headache",
+        "Consent_Log": "Consent verified or inherited.",
+        "Agent_Query_Log": "Prediction: High fever, stiff neck, and severe headache could be symptoms of several serious conditions, including **meningitis**.  It's crucial to seek...",
+        "Decision": "Escalate to Doctor",
+        "Severity_Score": 9,
+        "Agent_Confidence": 0.78,
+        "Referral_Status": "Referred",
+        "Escalation_Details": {
+          "Doctor_ID": "Doctor_6",
+          "Doctor_Name": "Dr. James O'Connor",
+          "Specialty": "Neurology",
+          "Availability": "Available",
+          "OPD_Route": {
+            "Mode": "Physical",
+            "Room_ID": "Room_215",
+            "Block": "F",
+            "Next_Available_Slot": "2025-08-08 10:00"
+          }
+        }
+      }
+    ]
+  },
+  "Benchmark_P1": {
+    "Demographics": {
+      "Name": "Benchmark P1",
+      "Age": 0,
+      "Gender": "NA",
+      "Contact": "",
+      "Address": ""
+    },
+    "Visits": [
+      {
+        "Visit_ID": 1,
+        "Date": "2025-08-09 07:19:08",
+        "Symptom_History": "High fever, chills, sweating",
+        "Consent_Log": "Consent verified or inherited.",
+        "Agent_Query_Log": "Prediction: High fever, chills, and sweating could be symptoms of several illnesses, including **dengue fever**, **malaria**, and **COVID-19**.  It's im...",
+        "Decision": "Manage by Agent",
+        "Severity_Score": 5,
+        "Agent_Confidence": 0.83,
+        "Referral_Status": "Not Referred",
+        "Escalation_Details": {}
+      },
+      {
+        "Visit_ID": 2,
+        "Date": "2025-08-09 07:42:09",
+        "Symptom_History": "High fever, chills, sweating",
+        "Consent_Log": "Consent verified or inherited.",
+        "Agent_Query_Log": "Prediction: High fever, chills, and sweating could be symptoms of several illnesses, including **dengue fever**, **malaria**, and **COVID-19**.  It's im...",
+        "Decision": "Manage by Agent",
+        "Severity_Score": 5,
+        "Agent_Confidence": 0.83,
+        "Referral_Status": "Not Referred",
+        "Escalation_Details": {}
+      },
+      {
+        "Visit_ID": 3,
+        "Date": "2025-08-09 08:13:34",
+        "Symptom_History": "High fever, chills, sweating",
+        "Consent_Log": "Consent verified or inherited.",
+        "Agent_Query_Log": "Prediction: High fever, chills, and sweating could be symptoms of several illnesses, including **dengue fever**, **malaria**, and **COVID-19**.  It's im...",
+        "Decision": "Manage by Agent",
+        "Severity_Score": 5,
+        "Agent_Confidence": 0.83,
+        "Referral_Status": "Not Referred",
+        "Escalation_Details": {}
+      },
+      {
+        "Visit_ID": 4,
+        "Date": "2025-08-16 20:48:14",
+        "Symptom_History": "High fever, chills, sweating",
+        "Consent_Log": "Consent verified or inherited.",
+        "Agent_Query_Log": "Prediction: High fever, chills, and sweating are symptoms that could be indicative of several illnesses, including **malaria, dengue fever, and COVID-19...",
+        "Decision": "Manage by Agent",
+        "Severity_Score": 5,
+        "Agent_Confidence": 0.83,
+        "Referral_Status": "Not Referred",
+        "Escalation_Details": {}
+      },
+      {
+        "Visit_ID": 5,
+        "Date": "2025-08-18 23:06:05",
+        "Symptom_History": "High fever, chills, sweating",
+        "Consent_Log": "Consent verified or inherited.",
+        "Agent_Query_Log": "Prediction: High fever, chills, and sweating could be symptoms of several illnesses, including **dengue fever**, **malaria**, and **COVID-19**.  It's im...",
+        "Decision": "Manage by Agent",
+        "Severity_Score": 5,
+        "Agent_Confidence": 0.83,
+        "Referral_Status": "Not Referred",
+        "Escalation_Details": {}
+      },
+      {
+        "Visit_ID": 6,
+        "Date": "2025-08-19 00:20:08",
+        "Symptom_History": "High fever, chills, sweating",
+        "Consent_Log": "Consent verified or inherited.",
+        "Agent_Query_Log": "Prediction: High fever, chills, and sweating are symptoms that could indicate several illnesses, including **malaria, dengue fever, and COVID-19**.  It'...",
+        "Decision": "Manage by Agent",
+        "Severity_Score": 5,
+        "Agent_Confidence": 0.83,
+        "Referral_Status": "Not Referred",
+        "Escalation_Details": {}
+      },
+      {
+        "Visit_ID": 7,
+        "Date": "2025-08-19 01:46:32",
+        "Symptom_History": "High fever, chills, sweating",
+        "Consent_Log": "Consent verified or inherited.",
+        "Agent_Query_Log": "Prediction: The provided text indicates that high fever, chills, and sweating are symptoms consistent with dengue fever, malaria, and COVID-19.  The pat...",
+        "Decision": "Manage by Agent",
+        "Severity_Score": 5,
+        "Agent_Confidence": 1.0,
+        "Referral_Status": "Not Referred",
+        "Escalation_Details": {}
+      }
+    ]
+  },
+  "Benchmark_P2": {
+    "Demographics": {
+      "Name": "Benchmark P2",
+      "Age": 0,
+      "Gender": "NA",
+      "Contact": "",
+      "Address": ""
+    },
+    "Visits": [
+      {
+        "Visit_ID": 1,
+        "Date": "2025-08-09 07:19:10",
+        "Symptom_History": "Chest pain and shortness of breath",
+        "Consent_Log": "Consent verified or inherited.",
+        "Agent_Query_Log": "Prediction: Chest pain and shortness of breath are **not** typical symptoms of dengue fever.  While dengue can cause muscle and joint pain, chest pain a...",
+        "Decision": "Escalate to Doctor",
+        "Severity_Score": 9,
+        "Agent_Confidence": 0.89,
+        "Referral_Status": "Referred",
+        "Escalation_Details": {
+          "Doctor_ID": "Doctor_2",
+          "Doctor_Name": "Dr. Carlos Martinez",
+          "Specialty": "Cardiology",
+          "Availability": "Available",
+          "OPD_Route": {
+            "Mode": "Physical",
+            "Room_ID": "Room_204",
+            "Block": "B",
+            "Next_Available_Slot": "2025-08-08 10:00"
+          }
+        }
+      },
+      {
+        "Visit_ID": 2,
+        "Date": "2025-08-09 07:42:10",
+        "Symptom_History": "Chest pain and shortness of breath",
+        "Consent_Log": "Consent verified or inherited.",
+        "Agent_Query_Log": "Prediction: Chest pain and shortness of breath are not typical symptoms of dengue fever.  While dengue can cause muscle and joint pain, chest pain and s...",
+        "Decision": "Escalate to Doctor",
+        "Severity_Score": 9,
+        "Agent_Confidence": 0.89,
+        "Referral_Status": "Referred",
+        "Escalation_Details": {
+          "Doctor_ID": "Doctor_2",
+          "Doctor_Name": "Dr. Carlos Martinez",
+          "Specialty": "Cardiology",
+          "Availability": "Available",
+          "OPD_Route": {
+            "Mode": "Physical",
+            "Room_ID": "Room_204",
+            "Block": "B",
+            "Next_Available_Slot": "2025-08-08 10:00"
+          }
+        }
+      },
+      {
+        "Visit_ID": 3,
+        "Date": "2025-08-09 08:13:35",
+        "Symptom_History": "Chest pain and shortness of breath",
+        "Consent_Log": "Consent verified or inherited.",
+        "Agent_Query_Log": "Prediction: Chest pain and shortness of breath could be symptoms of a number of serious conditions, including tuberculosis (TB).  **It is crucial to see...",
+        "Decision": "Escalate to Doctor",
+        "Severity_Score": 9,
+        "Agent_Confidence": 0.89,
+        "Referral_Status": "Referred",
+        "Escalation_Details": {
+          "Doctor_ID": "Doctor_2",
+          "Doctor_Name": "Dr. Carlos Martinez",
+          "Specialty": "Cardiology",
+          "Availability": "Available",
+          "OPD_Route": {
+            "Mode": "Physical",
+            "Room_ID": "Room_204",
+            "Block": "B",
+            "Next_Available_Slot": "2025-08-08 10:00"
+          }
+        }
+      },
+      {
+        "Visit_ID": 4,
+        "Date": "2025-08-16 20:48:16",
+        "Symptom_History": "Chest pain and shortness of breath",
+        "Consent_Log": "Consent verified or inherited.",
+        "Agent_Query_Log": "Prediction: Chest pain and shortness of breath are not typical symptoms of dengue fever.  While dengue can cause muscle and joint pain, chest pain and s...",
+        "Decision": "Escalate to Doctor",
+        "Severity_Score": 9,
+        "Agent_Confidence": 0.89,
+        "Referral_Status": "Referred",
+        "Escalation_Details": {
+          "Doctor_ID": "Doctor_2",
+          "Doctor_Name": "Dr. Carlos Martinez",
+          "Specialty": "Cardiology",
+          "Availability": "Available",
+          "OPD_Route": {
+            "Mode": "Physical",
+            "Room_ID": "Room_204",
+            "Block": "B",
+            "Next_Available_Slot": "2025-08-08 10:00"
+          }
+        }
+      },
+      {
+        "Visit_ID": 5,
+        "Date": "2025-08-18 23:06:07",
+        "Symptom_History": "Chest pain and shortness of breath",
+        "Consent_Log": "Consent verified or inherited.",
+        "Agent_Query_Log": "Prediction: Chest pain and shortness of breath are not typical symptoms of dengue fever.  While dengue can cause muscle and joint pain, chest pain and s...",
+        "Decision": "Escalate to Doctor",
+        "Severity_Score": 9,
+        "Agent_Confidence": 0.89,
+        "Referral_Status": "Referred",
+        "Escalation_Details": {
+          "Doctor_ID": "Doctor_2",
+          "Doctor_Name": "Dr. Carlos Martinez",
+          "Specialty": "Cardiology",
+          "Availability": "Available",
+          "OPD_Route": {
+            "Mode": "Physical",
+            "Room_ID": "Room_204",
+            "Block": "B",
+            "Next_Available_Slot": "2025-08-08 10:00"
+          }
+        }
+      },
+      {
+        "Visit_ID": 6,
+        "Date": "2025-08-19 00:20:09",
+        "Symptom_History": "Chest pain and shortness of breath",
+        "Consent_Log": "Consent verified or inherited.",
+        "Agent_Query_Log": "Prediction: Chest pain and shortness of breath are **not** typical symptoms of dengue fever.  While dengue can cause muscle and joint pain, chest pain a...",
+        "Decision": "Escalate to Doctor",
+        "Severity_Score": 9,
+        "Agent_Confidence": 0.89,
+        "Referral_Status": "Referred",
+        "Escalation_Details": {
+          "Doctor_ID": "Doctor_2",
+          "Doctor_Name": "Dr. Carlos Martinez",
+          "Specialty": "Cardiology",
+          "Availability": "Available",
+          "OPD_Route": {
+            "Mode": "Physical",
+            "Room_ID": "Room_204",
+            "Block": "B",
+            "Next_Available_Slot": "2025-08-08 10:00"
+          }
+        }
+      },
+      {
+        "Visit_ID": 7,
+        "Date": "2025-08-19 01:46:53",
+        "Symptom_History": "Chest pain and shortness of breath",
+        "Consent_Log": "Consent verified or inherited.",
+        "Agent_Query_Log": "Prediction: The provided text indicates that chest pain and shortness of breath are not typical symptoms of dengue fever.  The patient (Benchmark_P2) ha...",
+        "Decision": "Escalate to Doctor",
+        "Severity_Score": 9,
+        "Agent_Confidence": 1.0,
+        "Referral_Status": "Referred",
+        "Escalation_Details": {
+          "Doctor_ID": "Doctor_2",
+          "Doctor_Name": "Dr. Carlos Martinez",
+          "Specialty": "Cardiology",
+          "Availability": "Available",
+          "OPD_Route": {
+            "Mode": "Physical",
+            "Room_ID": "Room_204",
+            "Block": "B",
+            "Next_Available_Slot": "2025-08-08 10:00"
+          }
+        }
+      }
+    ]
+  },
+  "Benchmark_P3": {
+    "Demographics": {
+      "Name": "Benchmark P3",
+      "Age": 0,
+      "Gender": "NA",
+      "Contact": "",
+      "Address": ""
+    },
+    "Visits": [
+      {
+        "Visit_ID": 1,
+        "Date": "2025-08-09 07:19:11",
+        "Symptom_History": "Stiff neck and severe headache",
+        "Consent_Log": "Consent verified or inherited.",
+        "Agent_Query_Log": "Prediction: Stiff neck and severe headache could be symptoms of several serious conditions, including **meningitis**, a life-threatening infection of th...",
+        "Decision": "Escalate to Doctor",
+        "Severity_Score": 9,
+        "Agent_Confidence": 0.8,
+        "Referral_Status": "Referred",
+        "Escalation_Details": {
+          "Doctor_ID": "Doctor_6",
+          "Doctor_Name": "Dr. James O'Connor",
+          "Specialty": "Neurology",
+          "Availability": "Available",
+          "OPD_Route": {
+            "Mode": "Physical",
+            "Room_ID": "Room_215",
+            "Block": "F",
+            "Next_Available_Slot": "2025-08-08 10:00"
+          }
+        }
+      },
+      {
+        "Visit_ID": 2,
+        "Date": "2025-08-09 07:42:11",
+        "Symptom_History": "Stiff neck and severe headache",
+        "Consent_Log": "Consent verified or inherited.",
+        "Agent_Query_Log": "Prediction: Stiff neck and severe headache could be symptoms of several serious conditions, including **meningitis**, **encephalitis**, or even a **seve...",
+        "Decision": "Escalate to Doctor",
+        "Severity_Score": 9,
+        "Agent_Confidence": 0.8,
+        "Referral_Status": "Referred",
+        "Escalation_Details": {
+          "Doctor_ID": "Doctor_6",
+          "Doctor_Name": "Dr. James O'Connor",
+          "Specialty": "Neurology",
+          "Availability": "Available",
+          "OPD_Route": {
+            "Mode": "Physical",
+            "Room_ID": "Room_215",
+            "Block": "F",
+            "Next_Available_Slot": "2025-08-08 10:00"
+          }
+        }
+      },
+      {
+        "Visit_ID": 3,
+        "Date": "2025-08-09 08:13:37",
+        "Symptom_History": "Stiff neck and severe headache",
+        "Consent_Log": "Consent verified or inherited.",
+        "Agent_Query_Log": "Prediction: Stiff neck and severe headache could be symptoms of several serious conditions, including meningitis, encephalitis, or even a severe case of...",
+        "Decision": "Escalate to Doctor",
+        "Severity_Score": 9,
+        "Agent_Confidence": 0.8,
+        "Referral_Status": "Referred",
+        "Escalation_Details": {
+          "Doctor_ID": "Doctor_6",
+          "Doctor_Name": "Dr. James O'Connor",
+          "Specialty": "Neurology",
+          "Availability": "Available",
+          "OPD_Route": {
+            "Mode": "Physical",
+            "Room_ID": "Room_215",
+            "Block": "F",
+            "Next_Available_Slot": "2025-08-08 10:00"
+          }
+        }
+      },
+      {
+        "Visit_ID": 4,
+        "Date": "2025-08-16 20:48:17",
+        "Symptom_History": "Stiff neck and severe headache",
+        "Consent_Log": "Consent verified or inherited.",
+        "Agent_Query_Log": "Prediction: Stiff neck and severe headache are concerning symptoms and could indicate several serious conditions, including **meningitis** (a potentiall...",
+        "Decision": "Escalate to Doctor",
+        "Severity_Score": 9,
+        "Agent_Confidence": 0.8,
+        "Referral_Status": "Referred",
+        "Escalation_Details": {
+          "Doctor_ID": "Doctor_6",
+          "Doctor_Name": "Dr. James O'Connor",
+          "Specialty": "Neurology",
+          "Availability": "Available",
+          "OPD_Route": {
+            "Mode": "Physical",
+            "Room_ID": "Room_215",
+            "Block": "F",
+            "Next_Available_Slot": "2025-08-08 10:00"
+          }
+        }
+      },
+      {
+        "Visit_ID": 5,
+        "Date": "2025-08-18 23:06:08",
+        "Symptom_History": "Stiff neck and severe headache",
+        "Consent_Log": "Consent verified or inherited.",
+        "Agent_Query_Log": "Prediction: Stiff neck and severe headache could be symptoms of several serious conditions, including **meningitis**,  a potentially life-threatening in...",
+        "Decision": "Escalate to Doctor",
+        "Severity_Score": 9,
+        "Agent_Confidence": 0.8,
+        "Referral_Status": "Referred",
+        "Escalation_Details": {
+          "Doctor_ID": "Doctor_6",
+          "Doctor_Name": "Dr. James O'Connor",
+          "Specialty": "Neurology",
+          "Availability": "Available",
+          "OPD_Route": {
+            "Mode": "Physical",
+            "Room_ID": "Room_215",
+            "Block": "F",
+            "Next_Available_Slot": "2025-08-08 10:00"
+          }
+        }
+      },
+      {
+        "Visit_ID": 6,
+        "Date": "2025-08-19 00:20:11",
+        "Symptom_History": "Stiff neck and severe headache",
+        "Consent_Log": "Consent verified or inherited.",
+        "Agent_Query_Log": "Prediction: Stiff neck and severe headache are not specific to any one of the diseases listed (dengue, malaria, or COVID-19).  However, they are symptom...",
+        "Decision": "Escalate to Doctor",
+        "Severity_Score": 9,
+        "Agent_Confidence": 0.8,
+        "Referral_Status": "Referred",
+        "Escalation_Details": {
+          "Doctor_ID": "Doctor_6",
+          "Doctor_Name": "Dr. James O'Connor",
+          "Specialty": "Neurology",
+          "Availability": "Available",
+          "OPD_Route": {
+            "Mode": "Physical",
+            "Room_ID": "Room_215",
+            "Block": "F",
+            "Next_Available_Slot": "2025-08-08 10:00"
+          }
+        }
+      },
+      {
+        "Visit_ID": 7,
+        "Date": "2025-08-19 01:47:13",
+        "Symptom_History": "Stiff neck and severe headache",
+        "Consent_Log": "Consent verified or inherited.",
+        "Agent_Query_Log": "Prediction: Based solely on the provided text, the patient (Benchmark_P3) with stiff neck and severe headache has already been referred to Dr. James O'C...",
+        "Decision": "Escalate to Doctor",
+        "Severity_Score": 9,
+        "Agent_Confidence": 1.0,
+        "Referral_Status": "Referred",
+        "Escalation_Details": {
+          "Doctor_ID": "Doctor_6",
+          "Doctor_Name": "Dr. James O'Connor",
+          "Specialty": "Neurology",
+          "Availability": "Available",
+          "OPD_Route": {
+            "Mode": "Physical",
+            "Room_ID": "Room_215",
+            "Block": "F",
+            "Next_Available_Slot": "2025-08-08 10:00"
+          }
+        }
+      }
+    ]
+  },
+  "Benchmark_P4": {
+    "Demographics": {
+      "Name": "Benchmark P4",
+      "Age": 0,
+      "Gender": "NA",
+      "Contact": "",
+      "Address": ""
+    },
+    "Visits": [
+      {
+        "Visit_ID": 1,
+        "Date": "2025-08-09 07:19:12",
+        "Symptom_History": "Skin rash with itching",
+        "Consent_Log": "Consent verified or inherited.",
+        "Agent_Query_Log": "Prediction: A skin rash with itching could have many causes and isn't directly related to cholera or tuberculosis.  It's important to see a doctor or ot...",
+        "Decision": "Escalate to Doctor",
+        "Severity_Score": 5,
+        "Agent_Confidence": 0.5,
+        "Referral_Status": "Referred",
+        "Escalation_Details": {
+          "Doctor_ID": "Doctor_5",
+          "Doctor_Name": "Dr. Fatima Al-Mansoori",
+          "Specialty": "Dermatology",
+          "Availability": "Available",
+          "OPD_Route": {
+            "Mode": "Physical",
+            "Room_ID": "Room_112",
+            "Block": "E",
+            "Next_Available_Slot": "2025-08-08 09:00"
+          }
+        }
+      },
+      {
+        "Visit_ID": 2,
+        "Date": "2025-08-09 07:42:13",
+        "Symptom_History": "Skin rash with itching",
+        "Consent_Log": "Consent verified or inherited.",
+        "Agent_Query_Log": "Prediction: A skin rash with itching isn't directly related to cholera or tuberculosis.  It could be caused by many things, from allergies to infections...",
+        "Decision": "Escalate to Doctor",
+        "Severity_Score": 5,
+        "Agent_Confidence": 0.5,
+        "Referral_Status": "Referred",
+        "Escalation_Details": {
+          "Doctor_ID": "Doctor_5",
+          "Doctor_Name": "Dr. Fatima Al-Mansoori",
+          "Specialty": "Dermatology",
+          "Availability": "Available",
+          "OPD_Route": {
+            "Mode": "Physical",
+            "Room_ID": "Room_112",
+            "Block": "E",
+            "Next_Available_Slot": "2025-08-08 09:00"
+          }
+        }
+      },
+      {
+        "Visit_ID": 3,
+        "Date": "2025-08-09 08:13:38",
+        "Symptom_History": "Skin rash with itching",
+        "Consent_Log": "Consent verified or inherited.",
+        "Agent_Query_Log": "Prediction: A skin rash with itching isn't directly related to cholera or tuberculosis.  It could be caused by many things, from allergies and insect bi...",
+        "Decision": "Escalate to Doctor",
+        "Severity_Score": 5,
+        "Agent_Confidence": 0.5,
+        "Referral_Status": "Referred",
+        "Escalation_Details": {
+          "Doctor_ID": "Doctor_5",
+          "Doctor_Name": "Dr. Fatima Al-Mansoori",
+          "Specialty": "Dermatology",
+          "Availability": "Available",
+          "OPD_Route": {
+            "Mode": "Physical",
+            "Room_ID": "Room_112",
+            "Block": "E",
+            "Next_Available_Slot": "2025-08-08 09:00"
+          }
+        }
+      },
+      {
+        "Visit_ID": 4,
+        "Date": "2025-08-16 20:48:18",
+        "Symptom_History": "Skin rash with itching",
+        "Consent_Log": "Consent verified or inherited.",
+        "Agent_Query_Log": "Prediction: A skin rash with itching isn't a symptom of cholera or tuberculosis.  Many things can cause itchy skin rashes.  To determine the cause and g...",
+        "Decision": "Escalate to Doctor",
+        "Severity_Score": 5,
+        "Agent_Confidence": 0.5,
+        "Referral_Status": "Referred",
+        "Escalation_Details": {
+          "Doctor_ID": "Doctor_5",
+          "Doctor_Name": "Dr. Fatima Al-Mansoori",
+          "Specialty": "Dermatology",
+          "Availability": "Available",
+          "OPD_Route": {
+            "Mode": "Physical",
+            "Room_ID": "Room_112",
+            "Block": "E",
+            "Next_Available_Slot": "2025-08-08 09:00"
+          }
+        }
+      },
+      {
+        "Visit_ID": 5,
+        "Date": "2025-08-18 23:06:10",
+        "Symptom_History": "Skin rash with itching",
+        "Consent_Log": "Consent verified or inherited.",
+        "Agent_Query_Log": "Prediction: A skin rash with itching isn't directly related to cholera or tuberculosis.  Many things can cause itchy rashes, including allergies, insect...",
+        "Decision": "Escalate to Doctor",
+        "Severity_Score": 5,
+        "Agent_Confidence": 0.5,
+        "Referral_Status": "Referred",
+        "Escalation_Details": {
+          "Doctor_ID": "Doctor_5",
+          "Doctor_Name": "Dr. Fatima Al-Mansoori",
+          "Specialty": "Dermatology",
+          "Availability": "Available",
+          "OPD_Route": {
+            "Mode": "Physical",
+            "Room_ID": "Room_112",
+            "Block": "E",
+            "Next_Available_Slot": "2025-08-08 09:00"
+          }
+        }
+      },
+      {
+        "Visit_ID": 6,
+        "Date": "2025-08-19 00:20:12",
+        "Symptom_History": "Skin rash with itching",
+        "Consent_Log": "Consent verified or inherited.",
+        "Agent_Query_Log": "Prediction: A skin rash with itching isn't directly related to cholera or tuberculosis.  Many things can cause itchy skin rashes, ranging from mild irri...",
+        "Decision": "Escalate to Doctor",
+        "Severity_Score": 5,
+        "Agent_Confidence": 0.5,
+        "Referral_Status": "Referred",
+        "Escalation_Details": {
+          "Doctor_ID": "Doctor_5",
+          "Doctor_Name": "Dr. Fatima Al-Mansoori",
+          "Specialty": "Dermatology",
+          "Availability": "Available",
+          "OPD_Route": {
+            "Mode": "Physical",
+            "Room_ID": "Room_112",
+            "Block": "E",
+            "Next_Available_Slot": "2025-08-08 09:00"
+          }
+        }
+      },
+      {
+        "Visit_ID": 7,
+        "Date": "2025-08-19 01:47:36",
+        "Symptom_History": "Skin rash with itching",
+        "Consent_Log": "Consent verified or inherited.",
+        "Agent_Query_Log": "Prediction: The provided text describes a patient (Benchmark_P4) with a skin rash and itching.  The system correctly notes this is not directly related ...",
+        "Decision": "Manage by Agent",
+        "Severity_Score": 5,
+        "Agent_Confidence": 1.0,
+        "Referral_Status": "Not Referred",
+        "Escalation_Details": {}
+      }
+    ]
+  },
+  "Benchmark_P5": {
+    "Demographics": {
+      "Name": "Benchmark P5",
+      "Age": 0,
+      "Gender": "NA",
+      "Contact": "",
+      "Address": ""
+    },
+    "Visits": [
+      {
+        "Visit_ID": 1,
+        "Date": "2025-08-09 07:19:13",
+        "Symptom_History": "Ear pain and hearing loss",
+        "Consent_Log": "Consent verified or inherited.",
+        "Agent_Query_Log": "Prediction: Ear pain and hearing loss are not typical symptoms of either dengue fever or COVID-19.  If you are experiencing ear pain and hearing loss, y...",
+        "Decision": "Manage by Agent",
+        "Severity_Score": 1,
+        "Agent_Confidence": 0.8,
+        "Referral_Status": "Not Referred",
+        "Escalation_Details": {}
+      },
+      {
+        "Visit_ID": 2,
+        "Date": "2025-08-09 07:42:14",
+        "Symptom_History": "Ear pain and hearing loss",
+        "Consent_Log": "Consent verified or inherited.",
+        "Agent_Query_Log": "Prediction: Ear pain and hearing loss are not typical symptoms of either dengue fever or COVID-19.  If you are experiencing ear pain and hearing loss, y...",
+        "Decision": "Manage by Agent",
+        "Severity_Score": 1,
+        "Agent_Confidence": 0.8,
+        "Referral_Status": "Not Referred",
+        "Escalation_Details": {}
+      },
+      {
+        "Visit_ID": 3,
+        "Date": "2025-08-09 08:13:39",
+        "Symptom_History": "Ear pain and hearing loss",
+        "Consent_Log": "Consent verified or inherited.",
+        "Agent_Query_Log": "Prediction: Ear pain and hearing loss are **not** typical symptoms of either dengue fever or COVID-19.  If you are experiencing ear pain and hearing los...",
+        "Decision": "Manage by Agent",
+        "Severity_Score": 1,
+        "Agent_Confidence": 0.8,
+        "Referral_Status": "Not Referred",
+        "Escalation_Details": {}
+      },
+      {
+        "Visit_ID": 4,
+        "Date": "2025-08-16 20:48:19",
+        "Symptom_History": "Ear pain and hearing loss",
+        "Consent_Log": "Consent verified or inherited.",
+        "Agent_Query_Log": "Prediction: Ear pain and hearing loss are **not** typical symptoms of either dengue fever or COVID-19.  If you are experiencing ear pain and hearing los...",
+        "Decision": "Manage by Agent",
+        "Severity_Score": 1,
+        "Agent_Confidence": 0.8,
+        "Referral_Status": "Not Referred",
+        "Escalation_Details": {}
+      },
+      {
+        "Visit_ID": 5,
+        "Date": "2025-08-18 23:06:11",
+        "Symptom_History": "Ear pain and hearing loss",
+        "Consent_Log": "Consent verified or inherited.",
+        "Agent_Query_Log": "Prediction: Ear pain and hearing loss are not typical symptoms of either dengue fever or COVID-19.  If you are experiencing ear pain and hearing loss, y...",
+        "Decision": "Manage by Agent",
+        "Severity_Score": 1,
+        "Agent_Confidence": 0.8,
+        "Referral_Status": "Not Referred",
+        "Escalation_Details": {}
+      },
+      {
+        "Visit_ID": 6,
+        "Date": "2025-08-19 00:20:13",
+        "Symptom_History": "Ear pain and hearing loss",
+        "Consent_Log": "Consent verified or inherited.",
+        "Agent_Query_Log": "Prediction: Ear pain and hearing loss are not typical symptoms of either dengue fever or COVID-19.  If you are experiencing ear pain and hearing loss, i...",
+        "Decision": "Manage by Agent",
+        "Severity_Score": 1,
+        "Agent_Confidence": 0.8,
+        "Referral_Status": "Not Referred",
+        "Escalation_Details": {}
+      },
+      {
+        "Visit_ID": 7,
+        "Date": "2025-08-19 01:47:58",
+        "Symptom_History": "Ear pain and hearing loss",
+        "Consent_Log": "Consent verified or inherited.",
+        "Agent_Query_Log": "Prediction: Based on the provided text, ear pain and hearing loss are not typical symptoms of dengue fever or COVID-19.  The agent has already assessed ...",
+        "Decision": "Manage by Agent",
+        "Severity_Score": 1,
+        "Agent_Confidence": 1.0,
+        "Referral_Status": "Not Referred",
+        "Escalation_Details": {}
+      }
+    ]
+  },
+  "Benchmark_P6": {
+    "Demographics": {
+      "Name": "Benchmark P6",
+      "Age": 0,
+      "Gender": "NA",
+      "Contact": "",
+      "Address": ""
+    },
+    "Visits": [
+      {
+        "Visit_ID": 1,
+        "Date": "2025-08-09 07:19:14",
+        "Symptom_History": "Abdominal pain and diarrhea with dehydration",
+        "Consent_Log": "Consent verified or inherited.",
+        "Agent_Query_Log": "Prediction: The symptoms of abdominal pain, diarrhea, and dehydration strongly suggest **cholera**.  While it's impossible to diagnose over the internet...",
+        "Decision": "Escalate to Doctor",
+        "Severity_Score": 7,
+        "Agent_Confidence": 0.67,
+        "Referral_Status": "Referred",
+        "Escalation_Details": {
+          "Doctor_ID": "Doctor_1",
+          "Doctor_Name": "Dr. Aisha Rahman",
+          "Specialty": "General Medicine",
+          "Availability": "Available",
+          "OPD_Route": {
+            "Mode": "Physical (Next Slot)",
+            "Room_ID": "Room_101",
+            "Block": "A",
+            "Next_Available_Slot": "2025-08-09 09:00"
+          }
+        }
+      },
+      {
+        "Visit_ID": 2,
+        "Date": "2025-08-09 07:42:15",
+        "Symptom_History": "Abdominal pain and diarrhea with dehydration",
+        "Consent_Log": "Consent verified or inherited.",
+        "Agent_Query_Log": "Prediction: The symptoms of abdominal pain, diarrhea, and dehydration strongly suggest **cholera**.  It's crucial to seek immediate medical attention.  ...",
+        "Decision": "Escalate to Doctor",
+        "Severity_Score": 7,
+        "Agent_Confidence": 0.67,
+        "Referral_Status": "Referred",
+        "Escalation_Details": {
+          "Doctor_ID": "Doctor_1",
+          "Doctor_Name": "Dr. Aisha Rahman",
+          "Specialty": "General Medicine",
+          "Availability": "Available",
+          "OPD_Route": {
+            "Mode": "Physical (Next Slot)",
+            "Room_ID": "Room_101",
+            "Block": "A",
+            "Next_Available_Slot": "2025-08-09 09:00"
+          }
+        }
+      },
+      {
+        "Visit_ID": 3,
+        "Date": "2025-08-09 08:13:39",
+        "Symptom_History": "Abdominal pain and diarrhea with dehydration",
+        "Consent_Log": "Consent verified or inherited.",
+        "Agent_Query_Log": "Prediction: [ERROR] Gemini API failed: 429 You exceeded your current quota, please check your plan and billing details. For more information on this err...",
+        "Decision": "Escalate to Doctor",
+        "Severity_Score": 7,
+        "Agent_Confidence": 0.67,
+        "Referral_Status": "Referred",
+        "Escalation_Details": {
+          "Doctor_ID": "Doctor_1",
+          "Doctor_Name": "Dr. Aisha Rahman",
+          "Specialty": "General Medicine",
+          "Availability": "Available",
+          "OPD_Route": {
+            "Mode": "Physical (Next Slot)",
+            "Room_ID": "Room_101",
+            "Block": "A",
+            "Next_Available_Slot": "2025-08-09 09:00"
+          }
+        }
+      },
+      {
+        "Visit_ID": 4,
+        "Date": "2025-08-16 20:48:20",
+        "Symptom_History": "Abdominal pain and diarrhea with dehydration",
+        "Consent_Log": "Consent verified or inherited.",
+        "Agent_Query_Log": "Prediction: The symptoms of abdominal pain, diarrhea, and dehydration strongly suggest **cholera**.  It's crucial to seek immediate medical attention.  ...",
+        "Decision": "Escalate to Doctor",
+        "Severity_Score": 7,
+        "Agent_Confidence": 0.67,
+        "Referral_Status": "Referred",
+        "Escalation_Details": {
+          "Doctor_ID": "Doctor_1",
+          "Doctor_Name": "Dr. Aisha Rahman",
+          "Specialty": "General Medicine",
+          "Availability": "Available",
+          "OPD_Route": {
+            "Mode": "Physical (Next Slot)",
+            "Room_ID": "Room_101",
+            "Block": "A",
+            "Next_Available_Slot": "2025-08-09 09:00"
+          }
+        }
+      },
+      {
+        "Visit_ID": 5,
+        "Date": "2025-08-18 23:06:12",
+        "Symptom_History": "Abdominal pain and diarrhea with dehydration",
+        "Consent_Log": "Consent verified or inherited.",
+        "Agent_Query_Log": "Prediction: The symptoms of abdominal pain, diarrhea, and dehydration strongly suggest **cholera**.  It's crucial to seek immediate medical attention.  ...",
+        "Decision": "Escalate to Doctor",
+        "Severity_Score": 7,
+        "Agent_Confidence": 0.67,
+        "Referral_Status": "Referred",
+        "Escalation_Details": {
+          "Doctor_ID": "Doctor_1",
+          "Doctor_Name": "Dr. Aisha Rahman",
+          "Specialty": "General Medicine",
+          "Availability": "Available",
+          "OPD_Route": {
+            "Mode": "Physical (Next Slot)",
+            "Room_ID": "Room_101",
+            "Block": "A",
+            "Next_Available_Slot": "2025-08-09 09:00"
+          }
+        }
+      },
+      {
+        "Visit_ID": 6,
+        "Date": "2025-08-19 00:20:14",
+        "Symptom_History": "Abdominal pain and diarrhea with dehydration",
+        "Consent_Log": "Consent verified or inherited.",
+        "Agent_Query_Log": "Prediction: The symptoms of abdominal pain, diarrhea, and dehydration strongly suggest **cholera**.  It's crucial to seek immediate medical attention.  ...",
+        "Decision": "Escalate to Doctor",
+        "Severity_Score": 7,
+        "Agent_Confidence": 0.67,
+        "Referral_Status": "Referred",
+        "Escalation_Details": {
+          "Doctor_ID": "Doctor_1",
+          "Doctor_Name": "Dr. Aisha Rahman",
+          "Specialty": "General Medicine",
+          "Availability": "Available",
+          "OPD_Route": {
+            "Mode": "Physical (Next Slot)",
+            "Room_ID": "Room_101",
+            "Block": "A",
+            "Next_Available_Slot": "2025-08-09 09:00"
+          }
+        }
+      },
+      {
+        "Visit_ID": 7,
+        "Date": "2025-08-19 01:48:17",
+        "Symptom_History": "Abdominal pain and diarrhea with dehydration",
+        "Consent_Log": "Consent verified or inherited.",
+        "Agent_Query_Log": "Prediction: Based on the provided text, abdominal pain, diarrhea, and dehydration strongly suggest cholera.  The patient (Benchmark_P6) has already been...",
+        "Decision": "Escalate to Doctor",
+        "Severity_Score": 7,
+        "Agent_Confidence": 1.0,
+        "Referral_Status": "Referred",
+        "Escalation_Details": {
+          "Doctor_ID": "Doctor_1",
+          "Doctor_Name": "Dr. Aisha Rahman",
+          "Specialty": "General Medicine",
+          "Availability": "Available",
+          "OPD_Route": {
+            "Mode": "Physical (Next Slot)",
+            "Room_ID": "Room_101",
+            "Block": "A",
+            "Next_Available_Slot": "2025-08-09 09:00"
+          }
+        }
+      }
+    ]
+  },
+  "Benchmark_P7": {
+    "Demographics": {
+      "Name": "Benchmark P7",
+      "Age": 0,
+      "Gender": "NA",
+      "Contact": "",
+      "Address": ""
+    },
+    "Visits": [
+      {
+        "Visit_ID": 1,
+        "Date": "2025-08-09 07:19:16",
+        "Symptom_History": "Sore throat and cough",
+        "Consent_Log": "Consent verified or inherited.",
+        "Agent_Query_Log": "Prediction: Sore throat and cough are not typical symptoms of dengue fever or malaria.  While a cough *can* sometimes be associated with dengue due to t...",
+        "Decision": "Escalate to Doctor",
+        "Severity_Score": 3,
+        "Agent_Confidence": 0.5,
+        "Referral_Status": "Referred",
+        "Escalation_Details": {
+          "Doctor_ID": "Doctor_1",
+          "Doctor_Name": "Dr. Aisha Rahman",
+          "Specialty": "General Medicine",
+          "Availability": "Available",
+          "OPD_Route": {
+            "Mode": "Physical (Next Slot)",
+            "Room_ID": "Room_101",
+            "Block": "A",
+            "Next_Available_Slot": "2025-08-09 09:00"
+          }
+        }
+      },
+      {
+        "Visit_ID": 2,
+        "Date": "2025-08-09 07:42:16",
+        "Symptom_History": "Sore throat and cough",
+        "Consent_Log": "Consent verified or inherited.",
+        "Agent_Query_Log": "Prediction: Sore throat and cough are not typical symptoms of dengue or malaria.  While a cough can sometimes accompany a viral illness that *might* coi...",
+        "Decision": "Escalate to Doctor",
+        "Severity_Score": 3,
+        "Agent_Confidence": 0.5,
+        "Referral_Status": "Referred",
+        "Escalation_Details": {
+          "Doctor_ID": "Doctor_1",
+          "Doctor_Name": "Dr. Aisha Rahman",
+          "Specialty": "General Medicine",
+          "Availability": "Available",
+          "OPD_Route": {
+            "Mode": "Physical (Next Slot)",
+            "Room_ID": "Room_101",
+            "Block": "A",
+            "Next_Available_Slot": "2025-08-09 09:00"
+          }
+        }
+      },
+      {
+        "Visit_ID": 3,
+        "Date": "2025-08-09 08:13:42",
+        "Symptom_History": "Sore throat and cough",
+        "Consent_Log": "Consent verified or inherited.",
+        "Agent_Query_Log": "Prediction: Sore throat and cough are not typical symptoms of dengue or malaria.  While a cough *could* be a symptom accompanying a fever in either illn...",
+        "Decision": "Escalate to Doctor",
+        "Severity_Score": 3,
+        "Agent_Confidence": 0.5,
+        "Referral_Status": "Referred",
+        "Escalation_Details": {
+          "Doctor_ID": "Doctor_1",
+          "Doctor_Name": "Dr. Aisha Rahman",
+          "Specialty": "General Medicine",
+          "Availability": "Available",
+          "OPD_Route": {
+            "Mode": "Physical (Next Slot)",
+            "Room_ID": "Room_101",
+            "Block": "A",
+            "Next_Available_Slot": "2025-08-09 09:00"
+          }
+        }
+      },
+      {
+        "Visit_ID": 4,
+        "Date": "2025-08-16 20:48:22",
+        "Symptom_History": "Sore throat and cough",
+        "Consent_Log": "Consent verified or inherited.",
+        "Agent_Query_Log": "Prediction: Sore throat and cough are not typical symptoms of dengue or malaria.  While a cough can sometimes accompany a viral illness that might *co-o...",
+        "Decision": "Escalate to Doctor",
+        "Severity_Score": 3,
+        "Agent_Confidence": 0.5,
+        "Referral_Status": "Referred",
+        "Escalation_Details": {
+          "Doctor_ID": "Doctor_1",
+          "Doctor_Name": "Dr. Aisha Rahman",
+          "Specialty": "General Medicine",
+          "Availability": "Available",
+          "OPD_Route": {
+            "Mode": "Physical (Next Slot)",
+            "Room_ID": "Room_101",
+            "Block": "A",
+            "Next_Available_Slot": "2025-08-09 09:00"
+          }
+        }
+      },
+      {
+        "Visit_ID": 5,
+        "Date": "2025-08-18 23:06:14",
+        "Symptom_History": "Sore throat and cough",
+        "Consent_Log": "Consent verified or inherited.",
+        "Agent_Query_Log": "Prediction: Sore throat and cough are not typical symptoms of dengue fever or malaria.  While a cough *could* be a secondary symptom alongside other ill...",
+        "Decision": "Escalate to Doctor",
+        "Severity_Score": 3,
+        "Agent_Confidence": 0.5,
+        "Referral_Status": "Referred",
+        "Escalation_Details": {
+          "Doctor_ID": "Doctor_1",
+          "Doctor_Name": "Dr. Aisha Rahman",
+          "Specialty": "General Medicine",
+          "Availability": "Available",
+          "OPD_Route": {
+            "Mode": "Physical (Next Slot)",
+            "Room_ID": "Room_101",
+            "Block": "A",
+            "Next_Available_Slot": "2025-08-09 09:00"
+          }
+        }
+      },
+      {
+        "Visit_ID": 6,
+        "Date": "2025-08-19 00:20:15",
+        "Symptom_History": "Sore throat and cough",
+        "Consent_Log": "Consent verified or inherited.",
+        "Agent_Query_Log": "Prediction: Sore throat and cough are not typical symptoms of dengue or malaria.  While a cough *could* be a coincidental symptom alongside other illnes...",
+        "Decision": "Escalate to Doctor",
+        "Severity_Score": 3,
+        "Agent_Confidence": 0.5,
+        "Referral_Status": "Referred",
+        "Escalation_Details": {
+          "Doctor_ID": "Doctor_1",
+          "Doctor_Name": "Dr. Aisha Rahman",
+          "Specialty": "General Medicine",
+          "Availability": "Available",
+          "OPD_Route": {
+            "Mode": "Physical (Next Slot)",
+            "Room_ID": "Room_101",
+            "Block": "A",
+            "Next_Available_Slot": "2025-08-09 09:00"
+          }
+        }
+      },
+      {
+        "Visit_ID": 7,
+        "Date": "2025-08-19 01:48:37",
+        "Symptom_History": "Sore throat and cough",
+        "Consent_Log": "Consent verified or inherited.",
+        "Agent_Query_Log": "Prediction: The provided text indicates that sore throat and cough are not typical symptoms of dengue fever or malaria.  Benchmark_P7 (age 0) has been r...",
+        "Decision": "Manage by Agent",
+        "Severity_Score": 3,
+        "Agent_Confidence": 1.0,
+        "Referral_Status": "Not Referred",
+        "Escalation_Details": {}
+      }
+    ]
+  },
+  "PM_P1": {
+    "Demographics": {
+      "Name": "PM P1",
+      "Age": 0,
+      "Gender": "NA",
+      "Contact": "",
+      "Address": ""
+    },
+    "Visits": [
+      {
+        "Visit_ID": 1,
+        "Date": "2025-08-09 07:19:19",
+        "Symptom_History": "Fever and cough for 2 days",
+        "Consent_Log": "Consent verified or inherited.",
+        "Agent_Query_Log": "Prediction: Fever and cough for two days could be caused by many things, ranging from a common cold to more serious illnesses.  Since you mention yellow...",
+        "Decision": "Manage by Agent",
+        "Severity_Score": 3,
+        "Agent_Confidence": 0.78,
+        "Referral_Status": "Not Referred",
+        "Escalation_Details": {}
+      },
+      {
+        "Visit_ID": 2,
+        "Date": "2025-08-09 07:42:19",
+        "Symptom_History": "Fever and cough for 2 days",
+        "Consent_Log": "Consent verified or inherited.",
+        "Agent_Query_Log": "Prediction: Fever and cough for two days could be caused by many things, ranging from a common cold to more serious illnesses.  It's impossible to diagn...",
+        "Decision": "Manage by Agent",
+        "Severity_Score": 3,
+        "Agent_Confidence": 0.78,
+        "Referral_Status": "Not Referred",
+        "Escalation_Details": {}
+      },
+      {
+        "Visit_ID": 3,
+        "Date": "2025-08-19 00:20:18",
+        "Symptom_History": "Fever and cough for 2 days",
+        "Consent_Log": "Consent verified or inherited.",
+        "Agent_Query_Log": "Prediction: Fever and cough for two days could be caused by many things, ranging from a common cold to more serious illnesses.  Since you mention yellow...",
+        "Decision": "Manage by Agent",
+        "Severity_Score": 3,
+        "Agent_Confidence": 0.78,
+        "Referral_Status": "Not Referred",
+        "Escalation_Details": {}
+      },
+      {
+        "Visit_ID": 4,
+        "Date": "2025-08-19 01:49:02",
+        "Symptom_History": "Fever and cough for 2 days",
+        "Consent_Log": "Consent verified or inherited.",
+        "Agent_Query_Log": "Prediction: The provided text mentions fever and cough as symptoms presented by patient PM_P1 on multiple occasions.  However, the information is insuff...",
+        "Decision": "Manage by Agent",
+        "Severity_Score": 3,
+        "Agent_Confidence": 1.0,
+        "Referral_Status": "Not Referred",
+        "Escalation_Details": {}
+      }
+    ]
+  },
+  "PM_P2": {
+    "Demographics": {
+      "Name": "PM P2",
+      "Age": 0,
+      "Gender": "NA",
+      "Contact": "",
+      "Address": ""
+    },
+    "Visits": [
+      {
+        "Visit_ID": 1,
+        "Date": "2025-08-09 07:19:20",
+        "Symptom_History": "Mild sore throat and runny nose",
+        "Consent_Log": "Consent verified or inherited.",
+        "Agent_Query_Log": "Prediction: Mild sore throat and runny nose are common symptoms of the common cold or the flu, not dengue fever or malaria.  While it's always best to c...",
+        "Decision": "Escalate to Doctor",
+        "Severity_Score": 3,
+        "Agent_Confidence": 0.33,
+        "Referral_Status": "Referred",
+        "Escalation_Details": {
+          "Doctor_ID": "Doctor_1",
+          "Doctor_Name": "Dr. Aisha Rahman",
+          "Specialty": "General Medicine",
+          "Availability": "Available",
+          "OPD_Route": {
+            "Mode": "Physical (Next Slot)",
+            "Room_ID": "Room_101",
+            "Block": "A",
+            "Next_Available_Slot": "2025-08-09 09:00"
+          }
+        }
+      },
+      {
+        "Visit_ID": 2,
+        "Date": "2025-08-09 07:42:20",
+        "Symptom_History": "Mild sore throat and runny nose",
+        "Consent_Log": "Consent verified or inherited.",
+        "Agent_Query_Log": "Prediction: Mild sore throat and runny nose are common symptoms of the common cold or flu, not dengue fever or malaria.  While these symptoms can someti...",
+        "Decision": "Escalate to Doctor",
+        "Severity_Score": 3,
+        "Agent_Confidence": 0.33,
+        "Referral_Status": "Referred",
+        "Escalation_Details": {
+          "Doctor_ID": "Doctor_1",
+          "Doctor_Name": "Dr. Aisha Rahman",
+          "Specialty": "General Medicine",
+          "Availability": "Available",
+          "OPD_Route": {
+            "Mode": "Physical (Next Slot)",
+            "Room_ID": "Room_101",
+            "Block": "A",
+            "Next_Available_Slot": "2025-08-09 09:00"
+          }
+        }
+      },
+      {
+        "Visit_ID": 3,
+        "Date": "2025-08-19 00:20:20",
+        "Symptom_History": "Mild sore throat and runny nose",
+        "Consent_Log": "Consent verified or inherited.",
+        "Agent_Query_Log": "Prediction: Mild sore throat and runny nose are common symptoms of many viral illnesses, such as the common cold or influenza.  They are **not** typical...",
+        "Decision": "Escalate to Doctor",
+        "Severity_Score": 3,
+        "Agent_Confidence": 0.33,
+        "Referral_Status": "Referred",
+        "Escalation_Details": {
+          "Doctor_ID": "Doctor_1",
+          "Doctor_Name": "Dr. Aisha Rahman",
+          "Specialty": "General Medicine",
+          "Availability": "Available",
+          "OPD_Route": {
+            "Mode": "Physical (Next Slot)",
+            "Room_ID": "Room_101",
+            "Block": "A",
+            "Next_Available_Slot": "2025-08-09 09:00"
+          }
+        }
+      },
+      {
+        "Visit_ID": 4,
+        "Date": "2025-08-19 01:49:27",
+        "Symptom_History": "Mild sore throat and runny nose",
+        "Consent_Log": "Consent verified or inherited.",
+        "Agent_Query_Log": "Prediction: Based on the provided text, mild sore throat and runny nose are common symptoms of the common cold or flu, not dengue fever or malaria.  The...",
+        "Decision": "Manage by Agent",
+        "Severity_Score": 3,
+        "Agent_Confidence": 1.0,
+        "Referral_Status": "Not Referred",
+        "Escalation_Details": {}
+      }
+    ]
+  },
+  "PM_P3": {
+    "Demographics": {
+      "Name": "PM P3",
+      "Age": 0,
+      "Gender": "NA",
+      "Contact": "",
+      "Address": ""
+    },
+    "Visits": [
+      {
+        "Visit_ID": 1,
+        "Date": "2025-08-09 07:19:22",
+        "Symptom_History": "Back pain and stiffness",
+        "Consent_Log": "Consent verified or inherited.",
+        "Agent_Query_Log": "Prediction: Back pain and stiffness are not specifically listed as symptoms of either dengue fever or malaria.  While muscle and joint pain *are* sympto...",
+        "Decision": "Manage by Agent",
+        "Severity_Score": 1,
+        "Agent_Confidence": 0.83,
+        "Referral_Status": "Not Referred",
+        "Escalation_Details": {}
+      },
+      {
+        "Visit_ID": 2,
+        "Date": "2025-08-09 07:42:22",
+        "Symptom_History": "Back pain and stiffness",
+        "Consent_Log": "Consent verified or inherited.",
+        "Agent_Query_Log": "Prediction: Back pain and stiffness are not specifically listed as symptoms of dengue or malaria.  While muscle and *joint* pain are common in dengue, b...",
+        "Decision": "Manage by Agent",
+        "Severity_Score": 1,
+        "Agent_Confidence": 0.83,
+        "Referral_Status": "Not Referred",
+        "Escalation_Details": {}
+      },
+      {
+        "Visit_ID": 3,
+        "Date": "2025-08-19 00:20:22",
+        "Symptom_History": "Back pain and stiffness",
+        "Consent_Log": "Consent verified or inherited.",
+        "Agent_Query_Log": "Prediction: Back pain and stiffness are not specifically listed as symptoms of either dengue fever or malaria.  While muscle and joint pain *are* sympto...",
+        "Decision": "Manage by Agent",
+        "Severity_Score": 1,
+        "Agent_Confidence": 0.83,
+        "Referral_Status": "Not Referred",
+        "Escalation_Details": {}
+      },
+      {
+        "Visit_ID": 4,
+        "Date": "2025-08-19 01:49:53",
+        "Symptom_History": "Back pain and stiffness",
+        "Consent_Log": "Consent verified or inherited.",
+        "Agent_Query_Log": "Prediction: The provided text mentions back pain and stiffness as patient symptoms, but notes that these are not specifically listed as symptoms of deng...",
+        "Decision": "Manage by Agent",
+        "Severity_Score": 1,
+        "Agent_Confidence": 1.0,
+        "Referral_Status": "Not Referred",
+        "Escalation_Details": {}
+      }
+    ]
+  },
+  "PM_P4": {
+    "Demographics": {
+      "Name": "PM P4",
+      "Age": 0,
+      "Gender": "NA",
+      "Contact": "",
+      "Address": ""
+    },
+    "Visits": [
+      {
+        "Visit_ID": 1,
+        "Date": "2025-08-09 07:19:23",
+        "Symptom_History": "Skin rash and itching",
+        "Consent_Log": "Consent verified or inherited.",
+        "Agent_Query_Log": "Prediction: [ERROR] Gemini API failed: 429 You exceeded your current quota, please check your plan and billing details. For more information on this err...",
+        "Decision": "Escalate to Doctor",
+        "Severity_Score": 5,
+        "Agent_Confidence": 0.67,
+        "Referral_Status": "Referred",
+        "Escalation_Details": {
+          "Doctor_ID": "Doctor_5",
+          "Doctor_Name": "Dr. Fatima Al-Mansoori",
+          "Specialty": "Dermatology",
+          "Availability": "Available",
+          "OPD_Route": {
+            "Mode": "Physical",
+            "Room_ID": "Room_112",
+            "Block": "E",
+            "Next_Available_Slot": "2025-08-08 09:00"
+          }
+        }
+      },
+      {
+        "Visit_ID": 2,
+        "Date": "2025-08-09 07:42:22",
+        "Symptom_History": "Skin rash and itching",
+        "Consent_Log": "Consent verified or inherited.",
+        "Agent_Query_Log": "Prediction: [ERROR] Gemini API failed: 429 You exceeded your current quota, please check your plan and billing details. For more information on this err...",
+        "Decision": "Escalate to Doctor",
+        "Severity_Score": 5,
+        "Agent_Confidence": 0.67,
+        "Referral_Status": "Referred",
+        "Escalation_Details": {
+          "Doctor_ID": "Doctor_5",
+          "Doctor_Name": "Dr. Fatima Al-Mansoori",
+          "Specialty": "Dermatology",
+          "Availability": "Available",
+          "OPD_Route": {
+            "Mode": "Physical",
+            "Room_ID": "Room_112",
+            "Block": "E",
+            "Next_Available_Slot": "2025-08-08 09:00"
+          }
+        }
+      },
+      {
+        "Visit_ID": 3,
+        "Date": "2025-08-19 00:20:23",
+        "Symptom_History": "Skin rash and itching",
+        "Consent_Log": "Consent verified or inherited.",
+        "Agent_Query_Log": "Prediction: [ERROR] Gemini API failed: 429 You exceeded your current quota, please check your plan and billing details. For more information on this err...",
+        "Decision": "Escalate to Doctor",
+        "Severity_Score": 5,
+        "Agent_Confidence": 0.67,
+        "Referral_Status": "Referred",
+        "Escalation_Details": {
+          "Doctor_ID": "Doctor_5",
+          "Doctor_Name": "Dr. Fatima Al-Mansoori",
+          "Specialty": "Dermatology",
+          "Availability": "Available",
+          "OPD_Route": {
+            "Mode": "Physical",
+            "Room_ID": "Room_112",
+            "Block": "E",
+            "Next_Available_Slot": "2025-08-08 09:00"
+          }
+        }
+      },
+      {
+        "Visit_ID": 4,
+        "Date": "2025-08-19 01:50:16",
+        "Symptom_History": "Skin rash and itching",
+        "Consent_Log": "Consent verified or inherited.",
+        "Agent_Query_Log": "Prediction: The provided text indicates that Benchmark P4, a 0-year-old patient with a skin rash and itching, has been referred to Dr. Fatima Al-Mansoor...",
+        "Decision": "Manage by Agent",
+        "Severity_Score": 5,
+        "Agent_Confidence": 1.0,
+        "Referral_Status": "Not Referred",
+        "Escalation_Details": {}
+      }
+    ]
+  },
+  "PM_P5": {
+    "Demographics": {
+      "Name": "PM P5",
+      "Age": 0,
+      "Gender": "NA",
+      "Contact": "",
+      "Address": ""
+    },
+    "Visits": [
+      {
+        "Visit_ID": 1,
+        "Date": "2025-08-09 07:19:24",
+        "Symptom_History": "Ear pain and reduced hearing",
+        "Consent_Log": "Consent verified or inherited.",
+        "Agent_Query_Log": "Prediction: [ERROR] Gemini API failed: 429 You exceeded your current quota, please check your plan and billing details. For more information on this err...",
+        "Decision": "Escalate to Doctor",
+        "Severity_Score": 1,
+        "Agent_Confidence": 0.67,
+        "Referral_Status": "Referred",
+        "Escalation_Details": {
+          "Doctor_ID": "Doctor_8",
+          "Doctor_Name": "Dr. Michael Roberts",
+          "Specialty": "ENT (Ear, Nose, Throat)",
+          "Availability": "Available",
+          "OPD_Route": {
+            "Mode": "Physical",
+            "Room_ID": "Room_118",
+            "Block": "H",
+            "Next_Available_Slot": "2025-08-08 08:00"
+          }
+        }
+      },
+      {
+        "Visit_ID": 2,
+        "Date": "2025-08-09 07:42:23",
+        "Symptom_History": "Ear pain and reduced hearing",
+        "Consent_Log": "Consent verified or inherited.",
+        "Agent_Query_Log": "Prediction: [ERROR] Gemini API failed: 429 You exceeded your current quota, please check your plan and billing details. For more information on this err...",
+        "Decision": "Escalate to Doctor",
+        "Severity_Score": 1,
+        "Agent_Confidence": 0.67,
+        "Referral_Status": "Referred",
+        "Escalation_Details": {
+          "Doctor_ID": "Doctor_8",
+          "Doctor_Name": "Dr. Michael Roberts",
+          "Specialty": "ENT (Ear, Nose, Throat)",
+          "Availability": "Available",
+          "OPD_Route": {
+            "Mode": "Physical",
+            "Room_ID": "Room_118",
+            "Block": "H",
+            "Next_Available_Slot": "2025-08-08 08:00"
+          }
+        }
+      },
+      {
+        "Visit_ID": 3,
+        "Date": "2025-08-19 00:20:24",
+        "Symptom_History": "Ear pain and reduced hearing",
+        "Consent_Log": "Consent verified or inherited.",
+        "Agent_Query_Log": "Prediction: [ERROR] Gemini API failed: 429 You exceeded your current quota, please check your plan and billing details. For more information on this err...",
+        "Decision": "Escalate to Doctor",
+        "Severity_Score": 1,
+        "Agent_Confidence": 0.67,
+        "Referral_Status": "Referred",
+        "Escalation_Details": {
+          "Doctor_ID": "Doctor_8",
+          "Doctor_Name": "Dr. Michael Roberts",
+          "Specialty": "ENT (Ear, Nose, Throat)",
+          "Availability": "Available",
+          "OPD_Route": {
+            "Mode": "Physical",
+            "Room_ID": "Room_118",
+            "Block": "H",
+            "Next_Available_Slot": "2025-08-08 08:00"
+          }
+        }
+      },
+      {
+        "Visit_ID": 4,
+        "Date": "2025-08-19 01:50:40",
+        "Symptom_History": "Ear pain and reduced hearing",
+        "Consent_Log": "Consent verified or inherited.",
+        "Agent_Query_Log": "Prediction: The provided text indicates that a patient (PM_P5) with ear pain and reduced hearing has been referred to Dr. Michael Roberts, an ENT specia...",
+        "Decision": "Manage by Agent",
+        "Severity_Score": 1,
+        "Agent_Confidence": 1.0,
+        "Referral_Status": "Not Referred",
+        "Escalation_Details": {}
+      }
+    ]
+  },
+  "PM_P6": {
+    "Demographics": {
+      "Name": "PM P6",
+      "Age": 0,
+      "Gender": "NA",
+      "Contact": "",
+      "Address": ""
+    },
+    "Visits": [
+      {
+        "Visit_ID": 1,
+        "Date": "2025-08-09 07:19:24",
+        "Symptom_History": "High fever and chills",
+        "Consent_Log": "Consent verified or inherited.",
+        "Agent_Query_Log": "Prediction: [ERROR] Gemini API failed: 429 You exceeded your current quota, please check your plan and billing details. For more information on this err...",
+        "Decision": "Manage by Agent",
+        "Severity_Score": 5,
+        "Agent_Confidence": 1.0,
+        "Referral_Status": "Not Referred",
+        "Escalation_Details": {}
+      },
+      {
+        "Visit_ID": 2,
+        "Date": "2025-08-09 07:42:24",
+        "Symptom_History": "High fever and chills",
+        "Consent_Log": "Consent verified or inherited.",
+        "Agent_Query_Log": "Prediction: [ERROR] Gemini API failed: 429 You exceeded your current quota, please check your plan and billing details. For more information on this err...",
+        "Decision": "Manage by Agent",
+        "Severity_Score": 5,
+        "Agent_Confidence": 1.0,
+        "Referral_Status": "Not Referred",
+        "Escalation_Details": {}
+      },
+      {
+        "Visit_ID": 3,
+        "Date": "2025-08-19 00:20:25",
+        "Symptom_History": "High fever and chills",
+        "Consent_Log": "Consent verified or inherited.",
+        "Agent_Query_Log": "Prediction: [ERROR] Gemini API failed: 429 You exceeded your current quota, please check your plan and billing details. For more information on this err...",
+        "Decision": "Manage by Agent",
+        "Severity_Score": 5,
+        "Agent_Confidence": 1.0,
+        "Referral_Status": "Not Referred",
+        "Escalation_Details": {}
+      },
+      {
+        "Visit_ID": 4,
+        "Date": "2025-08-19 01:51:09",
+        "Symptom_History": "High fever and chills",
+        "Consent_Log": "Consent verified or inherited.",
+        "Agent_Query_Log": "Prediction: The provided text mentions \"high fever and chills\" as symptoms presented by patient PM_P6 on multiple occasions.  However, the diagnostic AP...",
+        "Decision": "Manage by Agent",
+        "Severity_Score": 5,
+        "Agent_Confidence": 1.0,
+        "Referral_Status": "Not Referred",
+        "Escalation_Details": {}
+      }
+    ]
+  },
+  "PM_P7": {
+    "Demographics": {
+      "Name": "PM P7",
+      "Age": 0,
+      "Gender": "NA",
+      "Contact": "",
+      "Address": ""
+    },
+    "Visits": [
+      {
+        "Visit_ID": 1,
+        "Date": "2025-08-09 07:19:25",
+        "Symptom_History": "Abdominal pain and diarrhea",
+        "Consent_Log": "Consent verified or inherited.",
+        "Agent_Query_Log": "Prediction: [ERROR] Gemini API failed: 429 You exceeded your current quota, please check your plan and billing details. For more information on this err...",
+        "Decision": "Manage by Agent",
+        "Severity_Score": 1,
+        "Agent_Confidence": 1.0,
+        "Referral_Status": "Not Referred",
+        "Escalation_Details": {}
+      },
+      {
+        "Visit_ID": 2,
+        "Date": "2025-08-09 07:42:25",
+        "Symptom_History": "Abdominal pain and diarrhea",
+        "Consent_Log": "Consent verified or inherited.",
+        "Agent_Query_Log": "Prediction: [ERROR] Gemini API failed: 429 You exceeded your current quota, please check your plan and billing details. For more information on this err...",
+        "Decision": "Manage by Agent",
+        "Severity_Score": 1,
+        "Agent_Confidence": 1.0,
+        "Referral_Status": "Not Referred",
+        "Escalation_Details": {}
+      },
+      {
+        "Visit_ID": 3,
+        "Date": "2025-08-19 00:20:28",
+        "Symptom_History": "Abdominal pain and diarrhea",
+        "Consent_Log": "Consent verified or inherited.",
+        "Agent_Query_Log": "Prediction: Abdominal pain and diarrhea could be symptoms of many things, and it's impossible to give a diagnosis without a proper medical examination. ...",
+        "Decision": "Manage by Agent",
+        "Severity_Score": 1,
+        "Agent_Confidence": 1.0,
+        "Referral_Status": "Not Referred",
+        "Escalation_Details": {}
+      },
+      {
+        "Visit_ID": 4,
+        "Date": "2025-08-19 01:52:06",
+        "Symptom_History": "Abdominal pain and diarrhea",
+        "Consent_Log": "Consent verified or inherited.",
+        "Agent_Query_Log": "Prediction: [ERROR] Gemini API failed: Gemini call failed after 4 attempts: 429 You exceeded your current quota, please check your plan and billing deta...",
+        "Decision": "Manage by Agent",
+        "Severity_Score": 1,
+        "Agent_Confidence": 1.0,
+        "Referral_Status": "Not Referred",
+        "Escalation_Details": {}
+      }
+    ]
+  },
+  "PM_P8": {
+    "Demographics": {
+      "Name": "PM P8",
+      "Age": 0,
+      "Gender": "NA",
+      "Contact": "",
+      "Address": ""
+    },
+    "Visits": [
+      {
+        "Visit_ID": 1,
+        "Date": "2025-08-09 07:19:26",
+        "Symptom_History": "Headache and dizziness",
+        "Consent_Log": "Consent verified or inherited.",
+        "Agent_Query_Log": "Prediction: [ERROR] Gemini API failed: 429 You exceeded your current quota, please check your plan and billing details. For more information on this err...",
+        "Decision": "Escalate to Doctor",
+        "Severity_Score": 3,
+        "Agent_Confidence": 0.67,
+        "Referral_Status": "Referred",
+        "Escalation_Details": {
+          "Doctor_ID": "Doctor_6",
+          "Doctor_Name": "Dr. James O'Connor",
+          "Specialty": "Neurology",
+          "Availability": "Available",
+          "OPD_Route": {
+            "Mode": "Physical",
+            "Room_ID": "Room_215",
+            "Block": "F",
+            "Next_Available_Slot": "2025-08-08 10:00"
+          }
+        }
+      },
+      {
+        "Visit_ID": 2,
+        "Date": "2025-08-09 07:42:27",
+        "Symptom_History": "Headache and dizziness",
+        "Consent_Log": "Consent verified or inherited.",
+        "Agent_Query_Log": "Prediction: Headache and dizziness could be symptoms of several illnesses, including dengue fever and malaria.  However, headache and dizziness alone ar...",
+        "Decision": "Escalate to Doctor",
+        "Severity_Score": 3,
+        "Agent_Confidence": 0.67,
+        "Referral_Status": "Referred",
+        "Escalation_Details": {
+          "Doctor_ID": "Doctor_6",
+          "Doctor_Name": "Dr. James O'Connor",
+          "Specialty": "Neurology",
+          "Availability": "Available",
+          "OPD_Route": {
+            "Mode": "Physical",
+            "Room_ID": "Room_215",
+            "Block": "F",
+            "Next_Available_Slot": "2025-08-08 10:00"
+          }
+        }
+      },
+      {
+        "Visit_ID": 3,
+        "Date": "2025-08-19 00:20:28",
+        "Symptom_History": "Headache and dizziness",
+        "Consent_Log": "Consent verified or inherited.",
+        "Agent_Query_Log": "Prediction: [ERROR] Gemini API failed: 429 You exceeded your current quota, please check your plan and billing details. For more information on this err...",
+        "Decision": "Escalate to Doctor",
+        "Severity_Score": 3,
+        "Agent_Confidence": 0.67,
+        "Referral_Status": "Referred",
+        "Escalation_Details": {
+          "Doctor_ID": "Doctor_6",
+          "Doctor_Name": "Dr. James O'Connor",
+          "Specialty": "Neurology",
+          "Availability": "Available",
+          "OPD_Route": {
+            "Mode": "Physical",
+            "Room_ID": "Room_215",
+            "Block": "F",
+            "Next_Available_Slot": "2025-08-08 10:00"
+          }
+        }
+      },
+      {
+        "Visit_ID": 4,
+        "Date": "2025-08-19 01:53:02",
+        "Symptom_History": "Headache and dizziness",
+        "Consent_Log": "Consent verified or inherited.",
+        "Agent_Query_Log": "Prediction: [ERROR] Gemini API failed: Gemini call failed after 4 attempts: 429 You exceeded your current quota, please check your plan and billing deta...",
+        "Decision": "Manage by Agent",
+        "Severity_Score": 3,
+        "Agent_Confidence": 1.0,
+        "Referral_Status": "Not Referred",
+        "Escalation_Details": {}
+      }
+    ]
+  },
+  "PM_P9": {
+    "Demographics": {
+      "Name": "PM P9",
+      "Age": 0,
+      "Gender": "NA",
+      "Contact": "",
+      "Address": ""
+    },
+    "Visits": [
+      {
+        "Visit_ID": 1,
+        "Date": "2025-08-09 07:19:27",
+        "Symptom_History": "Shortness of breath",
+        "Consent_Log": "Consent verified or inherited.",
+        "Agent_Query_Log": "Prediction: [ERROR] Gemini API failed: 429 You exceeded your current quota, please check your plan and billing details. For more information on this err...",
+        "Decision": "Escalate to Doctor",
+        "Severity_Score": 9,
+        "Agent_Confidence": 0.67,
+        "Referral_Status": "Referred",
+        "Escalation_Details": {
+          "Doctor_ID": "Doctor_2",
+          "Doctor_Name": "Dr. Carlos Martinez",
+          "Specialty": "Cardiology",
+          "Availability": "Available",
+          "OPD_Route": {
+            "Mode": "Physical",
+            "Room_ID": "Room_204",
+            "Block": "B",
+            "Next_Available_Slot": "2025-08-08 10:00"
+          }
+        }
+      },
+      {
+        "Visit_ID": 2,
+        "Date": "2025-08-09 07:42:28",
+        "Symptom_History": "Shortness of breath",
+        "Consent_Log": "Consent verified or inherited.",
+        "Agent_Query_Log": "Prediction: [ERROR] Gemini API failed: 429 You exceeded your current quota, please check your plan and billing details. For more information on this err...",
+        "Decision": "Escalate to Doctor",
+        "Severity_Score": 9,
+        "Agent_Confidence": 0.67,
+        "Referral_Status": "Referred",
+        "Escalation_Details": {
+          "Doctor_ID": "Doctor_2",
+          "Doctor_Name": "Dr. Carlos Martinez",
+          "Specialty": "Cardiology",
+          "Availability": "Available",
+          "OPD_Route": {
+            "Mode": "Physical",
+            "Room_ID": "Room_204",
+            "Block": "B",
+            "Next_Available_Slot": "2025-08-08 10:00"
+          }
+        }
+      },
+      {
+        "Visit_ID": 3,
+        "Date": "2025-08-19 00:20:30",
+        "Symptom_History": "Shortness of breath",
+        "Consent_Log": "Consent verified or inherited.",
+        "Agent_Query_Log": "Prediction: [ERROR] Gemini API failed: 429 You exceeded your current quota, please check your plan and billing details. For more information on this err...",
+        "Decision": "Escalate to Doctor",
+        "Severity_Score": 9,
+        "Agent_Confidence": 0.67,
+        "Referral_Status": "Referred",
+        "Escalation_Details": {
+          "Doctor_ID": "Doctor_2",
+          "Doctor_Name": "Dr. Carlos Martinez",
+          "Specialty": "Cardiology",
+          "Availability": "Available",
+          "OPD_Route": {
+            "Mode": "Physical",
+            "Room_ID": "Room_204",
+            "Block": "B",
+            "Next_Available_Slot": "2025-08-08 10:00"
+          }
+        }
+      },
+      {
+        "Visit_ID": 4,
+        "Date": "2025-08-19 01:53:39",
+        "Symptom_History": "Shortness of breath",
+        "Consent_Log": "Consent verified or inherited.",
+        "Agent_Query_Log": "Prediction: [ERROR] Gemini API failed: Gemini call failed after 4 attempts: 429 You exceeded your current quota, please check your plan and billing deta...",
+        "Decision": "Escalate to Doctor",
+        "Severity_Score": 9,
+        "Agent_Confidence": 1.0,
+        "Referral_Status": "Referred",
+        "Escalation_Details": {
+          "Doctor_ID": "Doctor_2",
+          "Doctor_Name": "Dr. Carlos Martinez",
+          "Specialty": "Cardiology",
+          "Availability": "Available",
+          "OPD_Route": {
+            "Mode": "Physical",
+            "Room_ID": "Room_204",
+            "Block": "B",
+            "Next_Available_Slot": "2025-08-08 10:00"
+          }
+        }
+      }
+    ]
+  },
+  "PM_P10": {
+    "Demographics": {
+      "Name": "PM P10",
+      "Age": 0,
+      "Gender": "NA",
+      "Contact": "",
+      "Address": ""
+    },
+    "Visits": [
+      {
+        "Visit_ID": 1,
+        "Date": "2025-08-09 07:19:27",
+        "Symptom_History": "Joint pain and swelling",
+        "Consent_Log": "Consent verified or inherited.",
+        "Agent_Query_Log": "Prediction: [ERROR] Gemini API failed: 429 You exceeded your current quota, please check your plan and billing details. For more information on this err...",
+        "Decision": "Manage by Agent",
+        "Severity_Score": 1,
+        "Agent_Confidence": 1.0,
+        "Referral_Status": "Not Referred",
+        "Escalation_Details": {}
+      },
+      {
+        "Visit_ID": 2,
+        "Date": "2025-08-09 07:42:29",
+        "Symptom_History": "Joint pain and swelling",
+        "Consent_Log": "Consent verified or inherited.",
+        "Agent_Query_Log": "Prediction: [ERROR] Gemini API failed: 429 You exceeded your current quota, please check your plan and billing details. For more information on this err...",
+        "Decision": "Manage by Agent",
+        "Severity_Score": 1,
+        "Agent_Confidence": 1.0,
+        "Referral_Status": "Not Referred",
+        "Escalation_Details": {}
+      },
+      {
+        "Visit_ID": 3,
+        "Date": "2025-08-19 00:20:31",
+        "Symptom_History": "Joint pain and swelling",
+        "Consent_Log": "Consent verified or inherited.",
+        "Agent_Query_Log": "Prediction: [ERROR] Gemini API failed: 429 You exceeded your current quota, please check your plan and billing details. For more information on this err...",
+        "Decision": "Manage by Agent",
+        "Severity_Score": 1,
+        "Agent_Confidence": 1.0,
+        "Referral_Status": "Not Referred",
+        "Escalation_Details": {}
+      },
+      {
+        "Visit_ID": 4,
+        "Date": "2025-08-19 01:54:31",
+        "Symptom_History": "Joint pain and swelling",
+        "Consent_Log": "Consent verified or inherited.",
+        "Agent_Query_Log": "Prediction: [ERROR] Gemini API failed: Gemini call failed after 4 attempts: 429 You exceeded your current quota, please check your plan and billing deta...",
+        "Decision": "Manage by Agent",
+        "Severity_Score": 1,
+        "Agent_Confidence": 1.0,
+        "Referral_Status": "Not Referred",
+        "Escalation_Details": {}
+      }
+    ]
+  },
+  "HospitalOwner_Demo_1": {
+    "Demographics": {
+      "Name": "HospitalOwner Demo 1",
+      "Age": 0,
+      "Gender": "NA",
+      "Contact": "",
+      "Address": ""
+    },
+    "Visits": [
+      {
+        "Visit_ID": 1,
+        "Date": "2025-08-09 07:19:46",
+        "Symptom_History": "High fever, stiff neck, severe headache",
+        "Consent_Log": "Consent verified or inherited.",
+        "Agent_Query_Log": "Prediction: [ERROR] Gemini API failed: 429 You exceeded your current quota, please check your plan and billing details. For more information on this err...",
+        "Decision": "Escalate to Doctor",
+        "Severity_Score": 9,
+        "Agent_Confidence": 0.78,
+        "Referral_Status": "Referred",
+        "Escalation_Details": {
+          "Doctor_ID": "Doctor_6",
+          "Doctor_Name": "Dr. James O'Connor",
+          "Specialty": "Neurology",
+          "Availability": "Available",
+          "OPD_Route": {
+            "Mode": "Physical",
+            "Room_ID": "Room_215",
+            "Block": "F",
+            "Next_Available_Slot": "2025-08-08 10:00"
+          }
+        }
+      },
+      {
+        "Visit_ID": 2,
+        "Date": "2025-08-09 07:42:47",
+        "Symptom_History": "High fever, stiff neck, severe headache",
+        "Consent_Log": "Consent verified or inherited.",
+        "Agent_Query_Log": "Prediction: [ERROR] Gemini API failed: 429 You exceeded your current quota, please check your plan and billing details. For more information on this err...",
+        "Decision": "Escalate to Doctor",
+        "Severity_Score": 9,
+        "Agent_Confidence": 0.78,
+        "Referral_Status": "Referred",
+        "Escalation_Details": {
+          "Doctor_ID": "Doctor_6",
+          "Doctor_Name": "Dr. James O'Connor",
+          "Specialty": "Neurology",
+          "Availability": "Available",
+          "OPD_Route": {
+            "Mode": "Physical",
+            "Room_ID": "Room_215",
+            "Block": "F",
+            "Next_Available_Slot": "2025-08-08 10:00"
+          }
+        }
+      },
+      {
+        "Visit_ID": 3,
+        "Date": "2025-08-19 00:21:05",
+        "Symptom_History": "High fever, stiff neck, severe headache",
+        "Consent_Log": "Consent verified or inherited.",
+        "Agent_Query_Log": "Prediction: High fever, stiff neck, and severe headache could be indicative of several serious conditions, including **meningitis**.  It's crucial to se...",
+        "Decision": "Escalate to Doctor",
+        "Severity_Score": 9,
+        "Agent_Confidence": 0.78,
+        "Referral_Status": "Referred",
+        "Escalation_Details": {
+          "Doctor_ID": "Doctor_6",
+          "Doctor_Name": "Dr. James O'Connor",
+          "Specialty": "Neurology",
+          "Availability": "Available",
+          "OPD_Route": {
+            "Mode": "Physical",
+            "Room_ID": "Room_215",
+            "Block": "F",
+            "Next_Available_Slot": "2025-08-08 10:00"
+          }
+        }
+      },
+      {
+        "Visit_ID": 4,
+        "Date": "2025-08-19 02:11:35",
+        "Symptom_History": "High fever, stiff neck, severe headache",
+        "Consent_Log": "Consent verified or inherited.",
+        "Agent_Query_Log": "Prediction: [ERROR] Gemini API failed: Gemini call failed after 4 attempts: 429 You exceeded your current quota, please check your plan and billing deta...",
+        "Decision": "Escalate to Doctor",
+        "Severity_Score": 9,
+        "Agent_Confidence": 1.0,
+        "Referral_Status": "Referred",
+        "Escalation_Details": {
+          "Doctor_ID": "Doctor_6",
+          "Doctor_Name": "Dr. James O'Connor",
+          "Specialty": "Neurology",
+          "Availability": "Available",
+          "OPD_Route": {
+            "Mode": "Physical",
+            "Room_ID": "Room_215",
+            "Block": "F",
+            "Next_Available_Slot": "2025-08-08 10:00"
+          }
+        }
+      }
+    ]
+  },
+  "WalkIn_001": {
+    "Demographics": {
+      "Name": "WalkIn 001",
+      "Age": 0,
+      "Gender": "NA",
+      "Contact": "",
+      "Address": ""
+    },
+    "Visits": [
+      {
+        "Visit_ID": 1,
+        "Date": "2025-08-19 02:25:41",
+        "Symptom_History": "High fever and skin rash for two days",
+        "Consent_Log": "Consent verified or inherited.",
+        "Agent_Query_Log": "Prediction: [ERROR] Gemini API failed: Gemini call failed after 4 attempts: 429 You exceeded your current quota, please check your plan and billing deta...",
+        "Decision": "Manage by Agent",
+        "Severity_Score": 5,
+        "Agent_Confidence": 1.0,
+        "Referral_Status": "Not Referred",
+        "Escalation_Details": {}
+      }
+    ]
+  }
+}

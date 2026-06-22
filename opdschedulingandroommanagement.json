@@ -1,0 +1,82 @@
+{
+  "Room_101": {
+    "Block": "A",
+    "Room_Type": "General Consultation",
+    "Capacity": 1,
+    "Current_Doctor": "Dr. Aisha Rahman",
+    "Availability_Status": "Occupied",
+    "Next_Available_Slot": "2025-08-09 09:00"
+  },
+  "Room_204": {
+    "Block": "B",
+    "Room_Type": "Cardiology",
+    "Capacity": 1,
+    "Current_Doctor": "Dr. Carlos Martinez",
+    "Availability_Status": "Available",
+    "Next_Available_Slot": "2025-08-08 10:00"
+  },
+  "Room_305": {
+    "Block": "C",
+    "Room_Type": "Pediatrics",
+    "Capacity": 1,
+    "Current_Doctor": "Dr. Emily Chen",
+    "Availability_Status": "Under Maintenance",
+    "Next_Available_Slot": "2025-08-12 11:00"
+  },
+  "Room_410": {
+    "Block": "D",
+    "Room_Type": "Orthopedics",
+    "Capacity": 1,
+    "Current_Doctor": "Dr. Rajesh Kumar",
+    "Availability_Status": "Occupied",
+    "Next_Available_Slot": "2025-08-09 14:00"
+  },
+  "Room_112": {
+    "Block": "E",
+    "Room_Type": "Dermatology",
+    "Capacity": 1,
+    "Current_Doctor": "Dr. Fatima Al-Mansoori",
+    "Availability_Status": "Available",
+    "Next_Available_Slot": "2025-08-08 09:00"
+  },
+  "Room_215": {
+    "Block": "F",
+    "Room_Type": "Neurology",
+    "Capacity": 1,
+    "Current_Doctor": "Dr. James O'Connor",
+    "Availability_Status": "Available",
+    "Next_Available_Slot": "2025-08-08 10:00"
+  },
+  "Room_320": {
+    "Block": "G",
+    "Room_Type": "Gynecology",
+    "Capacity": 1,
+    "Current_Doctor": "Dr. Priya Nair",
+    "Availability_Status": "Occupied",
+    "Next_Available_Slot": "2025-08-09 09:00"
+  },
+  "Room_118": {
+    "Block": "H",
+    "Room_Type": "ENT",
+    "Capacity": 1,
+    "Current_Doctor": "Dr. Michael Roberts",
+    "Availability_Status": "Available",
+    "Next_Available_Slot": "2025-08-08 08:00"
+  },
+  "Room_201": {
+    "Block": "I",
+    "Room_Type": "Psychiatry",
+    "Capacity": 1,
+    "Current_Doctor": "Dr. Lina Haddad",
+    "Availability_Status": "On Hold",
+    "Next_Available_Slot": "2025-08-15 14:00"
+  },
+  "Room_405": {
+    "Block": "J",
+    "Room_Type": "Ophthalmology",
+    "Capacity": 1,
+    "Current_Doctor": "Dr. Samuel Green",
+    "Availability_Status": "Available",
+    "Next_Available_Slot": "2025-08-08 09:00"
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "Doctor_1": {
+    "Name": "Dr. Aisha Rahman",
+    "Specialty": "General Medicine",
+    "Availability": "Available",
+    "OPD_Location": "OPD Block A, Room 101",
+    "Consultation_Schedule": [
+      {"Day": "Monday", "Time": "09:00-13:00"},
+      {"Day": "Wednesday", "Time": "09:00-13:00"},
+      {"Day": "Friday", "Time": "09:00-13:00"}
+    ]
+  },
+  "Doctor_2": {
+    "Name": "Dr. Carlos Martinez",
+    "Specialty": "Cardiology",
+    "Availability": "Available",
+    "OPD_Location": "OPD Block B, Room 204",
+    "Consultation_Schedule": [
+      {"Day": "Tuesday", "Time": "10:00-14:00"},
+      {"Day": "Thursday", "Time": "10:00-14:00"}
+    ]
+  },
+  "Doctor_3": {
+    "Name": "Dr. Emily Chen",
+    "Specialty": "Pediatrics",
+    "Availability": "On Leave",
+    "OPD_Location": "OPD Block C, Room 305",
+    "Consultation_Schedule": [
+      {"Day": "Monday", "Time": "11:00-15:00"},
+      {"Day": "Wednesday", "Time": "11:00-15:00"},
+      {"Day": "Saturday", "Time": "09:00-12:00"}
+    ]
+  },
+  "Doctor_4": {
+    "Name": "Dr. Rajesh Kumar",
+    "Specialty": "Orthopedics",
+    "Availability": "Available",
+    "OPD_Location": "OPD Block D, Room 410",
+    "Consultation_Schedule": [
+      {"Day": "Monday", "Time": "14:00-18:00"},
+      {"Day": "Thursday", "Time": "14:00-18:00"}
+    ]
+  },
+  "Doctor_5": {
+    "Name": "Dr. Fatima Al-Mansoori",
+    "Specialty": "Dermatology",
+    "Availability": "Available",
+    "OPD_Location": "OPD Block E, Room 112",
+    "Consultation_Schedule": [
+      {"Day": "Sunday", "Time": "09:00-12:00"},
+      {"Day": "Tuesday", "Time": "09:00-12:00"},
+      {"Day": "Thursday", "Time": "09:00-12:00"}
+    ]
+  },
+  "Doctor_6": {
+    "Name": "Dr. James O'Connor",
+    "Specialty": "Neurology",
+    "Availability": "Available",
+    "OPD_Location": "OPD Block F, Room 215",
+    "Consultation_Schedule": [
+      {"Day": "Wednesday", "Time": "10:00-14:00"},
+      {"Day": "Friday", "Time": "10:00-14:00"}
+    ]
+  },
+  "Doctor_7": {
+    "Name": "Dr. Priya Nair",
+    "Specialty": "Gynecology",
+    "Availability": "Available",
+    "OPD_Location": "OPD Block G, Room 320",
+    "Consultation_Schedule": [
+      {"Day": "Monday", "Time": "09:00-13:00"},
+      {"Day": "Thursday", "Time": "09:00-13:00"}
+    ]
+  },
+  "Doctor_8": {
+    "Name": "Dr. Michael Roberts",
+    "Specialty": "ENT (Ear, Nose, Throat)",
+    "Availability": "Available",
+    "OPD_Location": "OPD Block H, Room 118",
+    "Consultation_Schedule": [
+      {"Day": "Tuesday", "Time": "08:00-12:00"},
+      {"Day": "Friday", "Time": "08:00-12:00"}
+    ]
+  },
+  "Doctor_9": {
+    "Name": "Dr. Lina Haddad",
+    "Specialty": "Psychiatry",
+    "Availability": "On Leave",
+    "OPD_Location": "OPD Block I, Room 201",
+    "Consultation_Schedule": [
+      {"Day": "Monday", "Time": "14:00-18:00"},
+      {"Day": "Wednesday", "Time": "14:00-18:00"}
+    ]
+  },
+  "Doctor_10": {
+    "Name": "Dr. Samuel Green",
+    "Specialty": "Ophthalmology",
+    "Availability": "Available",
+    "OPD_Location": "OPD Block J, Room 405",
+    "Consultation_Schedule": [
+      {"Day": "Tuesday", "Time": "09:00-13:00"},
+      {"Day": "Thursday", "Time": "09:00-13:00"},
+      {"Day": "Saturday", "Time": "09:00-12:00"}
+    ]
+  }
+}

@@ -1,0 +1,2088 @@
+{
+  "Case_001": {
+    "Patient_ID": "P001",
+    "Visit_ID": "V001",
+    "Symptoms": [
+      "Fever",
+      "Headache",
+      "Muscle Pain"
+    ],
+    "Severity_Score": 4,
+    "Agent_Confidence": 0.85,
+    "Decision": "Manage by Agent",
+    "Escalated_To": null,
+    "Notes": "Likely viral fever; patient advised hydration and rest."
+  },
+  "Case_002": {
+    "Patient_ID": "P001",
+    "Visit_ID": "V002",
+    "Symptoms": [
+      "Chest Pain",
+      "Shortness of Breath"
+    ],
+    "Severity_Score": 9,
+    "Agent_Confidence": 0.6,
+    "Decision": "Escalate to Doctor",
+    "Escalated_To": "Dr. Rajesh Kumar (Orthopedics)",
+    "Notes": "Possible cardiac involvement; immediate referral."
+  },
+  "Case_003": {
+    "Patient_ID": "P002",
+    "Visit_ID": "V001",
+    "Symptoms": [
+      "Skin Rash",
+      "Itching"
+    ],
+    "Severity_Score": 3,
+    "Agent_Confidence": 0.92,
+    "Decision": "Manage by Agent",
+    "Escalated_To": null,
+    "Notes": "Suspected allergic reaction; advised antihistamines."
+  },
+  "Case_004": {
+    "Patient_ID": "P003",
+    "Visit_ID": "V001",
+    "Symptoms": [
+      "Persistent Cough",
+      "Weight Loss",
+      "Night Sweats"
+    ],
+    "Severity_Score": 8,
+    "Agent_Confidence": 0.75,
+    "Decision": "Escalate to Doctor",
+    "Escalated_To": "Dr. Emily Chen (Pediatrics)",
+    "Notes": "Possible tuberculosis; urgent lab tests recommended."
+  },
+  "Case_005": {
+    "Patient_ID": "P004",
+    "Visit_ID": "V001",
+    "Symptoms": [
+      "Fever",
+      "Severe Headache",
+      "Stiff Neck"
+    ],
+    "Severity_Score": 9,
+    "Agent_Confidence": 0.65,
+    "Decision": "Escalate to Doctor",
+    "Escalated_To": "Dr. Carlos Martinez (Cardiology)",
+    "Notes": "Suspected meningitis; hospital admission advised."
+  },
+  "Case_006": {
+    "Patient_ID": "P005",
+    "Visit_ID": "V001",
+    "Symptoms": [
+      "Sore Throat",
+      "Runny Nose",
+      "Cough"
+    ],
+    "Severity_Score": 2,
+    "Agent_Confidence": 0.95,
+    "Decision": "Manage by Agent",
+    "Escalated_To": null,
+    "Notes": "Likely common cold; symptomatic treatment advised."
+  },
+  "Case_007": {
+    "Patient_ID": "P006",
+    "Visit_ID": "V001",
+    "Symptoms": [
+      "Abdominal Pain",
+      "Diarrhea",
+      "Dehydration"
+    ],
+    "Severity_Score": 7,
+    "Agent_Confidence": 0.78,
+    "Decision": "Escalate to Doctor",
+    "Escalated_To": "Dr. Fatima Al-Mansoori (Dermatology)",
+    "Notes": "Possible cholera; rehydration therapy started."
+  },
+  "Case_008": {
+    "Patient_ID": "P007",
+    "Visit_ID": "V001",
+    "Symptoms": [
+      "Ear Pain",
+      "Hearing Loss"
+    ],
+    "Severity_Score": 4,
+    "Agent_Confidence": 0.88,
+    "Decision": "Manage by Agent",
+    "Escalated_To": null,
+    "Notes": "Likely ear infection; antibiotic ear drops suggested."
+  },
+  "Case_009": {
+    "Patient_ID": "P008",
+    "Visit_ID": "V001",
+    "Symptoms": [
+      "Severe Abdominal Pain",
+      "Blood in Stool"
+    ],
+    "Severity_Score": 9,
+    "Agent_Confidence": 0.55,
+    "Decision": "Escalate to Doctor",
+    "Escalated_To": "Dr. Priya Nair (Gynecology)",
+    "Notes": "Possible gastrointestinal bleeding; emergency consult."
+  },
+  "Case_010": {
+    "Patient_ID": "P009",
+    "Visit_ID": "V001",
+    "Symptoms": [
+      "High Fever",
+      "Chills",
+      "Sweating"
+    ],
+    "Severity_Score": 6,
+    "Agent_Confidence": 0.8,
+    "Decision": "Manage by Agent",
+    "Escalated_To": null,
+    "Notes": "Suspected malaria; blood smear test advised."
+  },
+  "Case_011": {
+    "Patient_ID": "Patient_11",
+    "Visit_ID": "V001",
+    "Symptoms": [
+      "High fever",
+      "stiff neck",
+      "severe headache"
+    ],
+    "Severity_Score": 9,
+    "Agent_Confidence": 0.78,
+    "Decision": "Escalate to Doctor",
+    "Escalated_To": "Dr. James O'Connor",
+    "Routing": {
+      "Doctor_ID": "Doctor_6",
+      "Doctor_Name": "Dr. James O'Connor",
+      "Specialty": "Neurology",
+      "Availability": "Available",
+      "OPD_Route": {
+        "Mode": "Physical",
+        "Room_ID": "Room_215",
+        "Block": "F",
+        "Next_Available_Slot": "2025-08-08 10:00"
+      }
+    },
+    "Timestamp": "2025-08-09 00:35:58",
+    "Notes": "Auto-logged via triage module."
+  },
+  "Case_012": {
+    "Patient_ID": "Benchmark_P1",
+    "Visit_ID": "V001",
+    "Symptoms": [
+      "High fever",
+      "chills",
+      "sweating"
+    ],
+    "Severity_Score": 5,
+    "Agent_Confidence": 0.83,
+    "Decision": "Manage by Agent",
+    "Escalated_To": null,
+    "Routing": {},
+    "Timestamp": "2025-08-09 07:19:08",
+    "Notes": "Auto-logged via triage module."
+  },
+  "Case_013": {
+    "Patient_ID": "Benchmark_P2",
+    "Visit_ID": "V001",
+    "Symptoms": [
+      "Chest pain and shortness of breath"
+    ],
+    "Severity_Score": 9,
+    "Agent_Confidence": 0.89,
+    "Decision": "Escalate to Doctor",
+    "Escalated_To": "Dr. Carlos Martinez",
+    "Routing": {
+      "Doctor_ID": "Doctor_2",
+      "Doctor_Name": "Dr. Carlos Martinez",
+      "Specialty": "Cardiology",
+      "Availability": "Available",
+      "OPD_Route": {
+        "Mode": "Physical",
+        "Room_ID": "Room_204",
+        "Block": "B",
+        "Next_Available_Slot": "2025-08-08 10:00"
+      }
+    },
+    "Timestamp": "2025-08-09 07:19:10",
+    "Notes": "Auto-logged via triage module."
+  },
+  "Case_014": {
+    "Patient_ID": "Benchmark_P3",
+    "Visit_ID": "V001",
+    "Symptoms": [
+      "Stiff neck and severe headache"
+    ],
+    "Severity_Score": 9,
+    "Agent_Confidence": 0.8,
+    "Decision": "Escalate to Doctor",
+    "Escalated_To": "Dr. James O'Connor",
+    "Routing": {
+      "Doctor_ID": "Doctor_6",
+      "Doctor_Name": "Dr. James O'Connor",
+      "Specialty": "Neurology",
+      "Availability": "Available",
+      "OPD_Route": {
+        "Mode": "Physical",
+        "Room_ID": "Room_215",
+        "Block": "F",
+        "Next_Available_Slot": "2025-08-08 10:00"
+      }
+    },
+    "Timestamp": "2025-08-09 07:19:11",
+    "Notes": "Auto-logged via triage module."
+  },
+  "Case_015": {
+    "Patient_ID": "Benchmark_P4",
+    "Visit_ID": "V001",
+    "Symptoms": [
+      "Skin rash with itching"
+    ],
+    "Severity_Score": 5,
+    "Agent_Confidence": 0.5,
+    "Decision": "Escalate to Doctor",
+    "Escalated_To": "Dr. Fatima Al-Mansoori",
+    "Routing": {
+      "Doctor_ID": "Doctor_5",
+      "Doctor_Name": "Dr. Fatima Al-Mansoori",
+      "Specialty": "Dermatology",
+      "Availability": "Available",
+      "OPD_Route": {
+        "Mode": "Physical",
+        "Room_ID": "Room_112",
+        "Block": "E",
+        "Next_Available_Slot": "2025-08-08 09:00"
+      }
+    },
+    "Timestamp": "2025-08-09 07:19:12",
+    "Notes": "Auto-logged via triage module."
+  },
+  "Case_016": {
+    "Patient_ID": "Benchmark_P5",
+    "Visit_ID": "V001",
+    "Symptoms": [
+      "Ear pain and hearing loss"
+    ],
+    "Severity_Score": 1,
+    "Agent_Confidence": 0.8,
+    "Decision": "Manage by Agent",
+    "Escalated_To": null,
+    "Routing": {},
+    "Timestamp": "2025-08-09 07:19:13",
+    "Notes": "Auto-logged via triage module."
+  },
+  "Case_017": {
+    "Patient_ID": "Benchmark_P6",
+    "Visit_ID": "V001",
+    "Symptoms": [
+      "Abdominal pain and diarrhea with dehydration"
+    ],
+    "Severity_Score": 7,
+    "Agent_Confidence": 0.67,
+    "Decision": "Escalate to Doctor",
+    "Escalated_To": "Dr. Aisha Rahman",
+    "Routing": {
+      "Doctor_ID": "Doctor_1",
+      "Doctor_Name": "Dr. Aisha Rahman",
+      "Specialty": "General Medicine",
+      "Availability": "Available",
+      "OPD_Route": {
+        "Mode": "Physical (Next Slot)",
+        "Room_ID": "Room_101",
+        "Block": "A",
+        "Next_Available_Slot": "2025-08-09 09:00"
+      }
+    },
+    "Timestamp": "2025-08-09 07:19:14",
+    "Notes": "Auto-logged via triage module."
+  },
+  "Case_018": {
+    "Patient_ID": "Benchmark_P7",
+    "Visit_ID": "V001",
+    "Symptoms": [
+      "Sore throat and cough"
+    ],
+    "Severity_Score": 3,
+    "Agent_Confidence": 0.5,
+    "Decision": "Escalate to Doctor",
+    "Escalated_To": "Dr. Aisha Rahman",
+    "Routing": {
+      "Doctor_ID": "Doctor_1",
+      "Doctor_Name": "Dr. Aisha Rahman",
+      "Specialty": "General Medicine",
+      "Availability": "Available",
+      "OPD_Route": {
+        "Mode": "Physical (Next Slot)",
+        "Room_ID": "Room_101",
+        "Block": "A",
+        "Next_Available_Slot": "2025-08-09 09:00"
+      }
+    },
+    "Timestamp": "2025-08-09 07:19:16",
+    "Notes": "Auto-logged via triage module."
+  },
+  "Case_019": {
+    "Patient_ID": "PM_P1",
+    "Visit_ID": "V001",
+    "Symptoms": [
+      "Fever and cough for 2 days"
+    ],
+    "Severity_Score": 3,
+    "Agent_Confidence": 0.78,
+    "Decision": "Manage by Agent",
+    "Escalated_To": null,
+    "Routing": {},
+    "Timestamp": "2025-08-09 07:19:19",
+    "Notes": "Auto-logged via triage module."
+  },
+  "Case_020": {
+    "Patient_ID": "PM_P2",
+    "Visit_ID": "V001",
+    "Symptoms": [
+      "Mild sore throat and runny nose"
+    ],
+    "Severity_Score": 3,
+    "Agent_Confidence": 0.33,
+    "Decision": "Escalate to Doctor",
+    "Escalated_To": "Dr. Aisha Rahman",
+    "Routing": {
+      "Doctor_ID": "Doctor_1",
+      "Doctor_Name": "Dr. Aisha Rahman",
+      "Specialty": "General Medicine",
+      "Availability": "Available",
+      "OPD_Route": {
+        "Mode": "Physical (Next Slot)",
+        "Room_ID": "Room_101",
+        "Block": "A",
+        "Next_Available_Slot": "2025-08-09 09:00"
+      }
+    },
+    "Timestamp": "2025-08-09 07:19:20",
+    "Notes": "Auto-logged via triage module."
+  },
+  "Case_021": {
+    "Patient_ID": "PM_P3",
+    "Visit_ID": "V001",
+    "Symptoms": [
+      "Back pain and stiffness"
+    ],
+    "Severity_Score": 1,
+    "Agent_Confidence": 0.83,
+    "Decision": "Manage by Agent",
+    "Escalated_To": null,
+    "Routing": {},
+    "Timestamp": "2025-08-09 07:19:22",
+    "Notes": "Auto-logged via triage module."
+  },
+  "Case_022": {
+    "Patient_ID": "PM_P4",
+    "Visit_ID": "V001",
+    "Symptoms": [
+      "Skin rash and itching"
+    ],
+    "Severity_Score": 5,
+    "Agent_Confidence": 0.67,
+    "Decision": "Escalate to Doctor",
+    "Escalated_To": "Dr. Fatima Al-Mansoori",
+    "Routing": {
+      "Doctor_ID": "Doctor_5",
+      "Doctor_Name": "Dr. Fatima Al-Mansoori",
+      "Specialty": "Dermatology",
+      "Availability": "Available",
+      "OPD_Route": {
+        "Mode": "Physical",
+        "Room_ID": "Room_112",
+        "Block": "E",
+        "Next_Available_Slot": "2025-08-08 09:00"
+      }
+    },
+    "Timestamp": "2025-08-09 07:19:23",
+    "Notes": "Auto-logged via triage module."
+  },
+  "Case_023": {
+    "Patient_ID": "PM_P5",
+    "Visit_ID": "V001",
+    "Symptoms": [
+      "Ear pain and reduced hearing"
+    ],
+    "Severity_Score": 1,
+    "Agent_Confidence": 0.67,
+    "Decision": "Escalate to Doctor",
+    "Escalated_To": "Dr. Michael Roberts",
+    "Routing": {
+      "Doctor_ID": "Doctor_8",
+      "Doctor_Name": "Dr. Michael Roberts",
+      "Specialty": "ENT (Ear, Nose, Throat)",
+      "Availability": "Available",
+      "OPD_Route": {
+        "Mode": "Physical",
+        "Room_ID": "Room_118",
+        "Block": "H",
+        "Next_Available_Slot": "2025-08-08 08:00"
+      }
+    },
+    "Timestamp": "2025-08-09 07:19:24",
+    "Notes": "Auto-logged via triage module."
+  },
+  "Case_024": {
+    "Patient_ID": "PM_P6",
+    "Visit_ID": "V001",
+    "Symptoms": [
+      "High fever and chills"
+    ],
+    "Severity_Score": 5,
+    "Agent_Confidence": 1.0,
+    "Decision": "Manage by Agent",
+    "Escalated_To": null,
+    "Routing": {},
+    "Timestamp": "2025-08-09 07:19:24",
+    "Notes": "Auto-logged via triage module."
+  },
+  "Case_025": {
+    "Patient_ID": "PM_P7",
+    "Visit_ID": "V001",
+    "Symptoms": [
+      "Abdominal pain and diarrhea"
+    ],
+    "Severity_Score": 1,
+    "Agent_Confidence": 1.0,
+    "Decision": "Manage by Agent",
+    "Escalated_To": null,
+    "Routing": {},
+    "Timestamp": "2025-08-09 07:19:25",
+    "Notes": "Auto-logged via triage module."
+  },
+  "Case_026": {
+    "Patient_ID": "PM_P8",
+    "Visit_ID": "V001",
+    "Symptoms": [
+      "Headache and dizziness"
+    ],
+    "Severity_Score": 3,
+    "Agent_Confidence": 0.67,
+    "Decision": "Escalate to Doctor",
+    "Escalated_To": "Dr. James O'Connor",
+    "Routing": {
+      "Doctor_ID": "Doctor_6",
+      "Doctor_Name": "Dr. James O'Connor",
+      "Specialty": "Neurology",
+      "Availability": "Available",
+      "OPD_Route": {
+        "Mode": "Physical",
+        "Room_ID": "Room_215",
+        "Block": "F",
+        "Next_Available_Slot": "2025-08-08 10:00"
+      }
+    },
+    "Timestamp": "2025-08-09 07:19:26",
+    "Notes": "Auto-logged via triage module."
+  },
+  "Case_027": {
+    "Patient_ID": "PM_P9",
+    "Visit_ID": "V001",
+    "Symptoms": [
+      "Shortness of breath"
+    ],
+    "Severity_Score": 9,
+    "Agent_Confidence": 0.67,
+    "Decision": "Escalate to Doctor",
+    "Escalated_To": "Dr. Carlos Martinez",
+    "Routing": {
+      "Doctor_ID": "Doctor_2",
+      "Doctor_Name": "Dr. Carlos Martinez",
+      "Specialty": "Cardiology",
+      "Availability": "Available",
+      "OPD_Route": {
+        "Mode": "Physical",
+        "Room_ID": "Room_204",
+        "Block": "B",
+        "Next_Available_Slot": "2025-08-08 10:00"
+      }
+    },
+    "Timestamp": "2025-08-09 07:19:27",
+    "Notes": "Auto-logged via triage module."
+  },
+  "Case_028": {
+    "Patient_ID": "PM_P10",
+    "Visit_ID": "V001",
+    "Symptoms": [
+      "Joint pain and swelling"
+    ],
+    "Severity_Score": 1,
+    "Agent_Confidence": 1.0,
+    "Decision": "Manage by Agent",
+    "Escalated_To": null,
+    "Routing": {},
+    "Timestamp": "2025-08-09 07:19:27",
+    "Notes": "Auto-logged via triage module."
+  },
+  "Case_029": {
+    "Patient_ID": "HospitalOwner_Demo_1",
+    "Visit_ID": "V001",
+    "Symptoms": [
+      "High fever",
+      "stiff neck",
+      "severe headache"
+    ],
+    "Severity_Score": 9,
+    "Agent_Confidence": 0.78,
+    "Decision": "Escalate to Doctor",
+    "Escalated_To": "Dr. James O'Connor",
+    "Routing": {
+      "Doctor_ID": "Doctor_6",
+      "Doctor_Name": "Dr. James O'Connor",
+      "Specialty": "Neurology",
+      "Availability": "Available",
+      "OPD_Route": {
+        "Mode": "Physical",
+        "Room_ID": "Room_215",
+        "Block": "F",
+        "Next_Available_Slot": "2025-08-08 10:00"
+      }
+    },
+    "Timestamp": "2025-08-09 07:19:46",
+    "Notes": "Auto-logged via triage module."
+  },
+  "Case_030": {
+    "Patient_ID": "Benchmark_P1",
+    "Visit_ID": "V002",
+    "Symptoms": [
+      "High fever",
+      "chills",
+      "sweating"
+    ],
+    "Severity_Score": 5,
+    "Agent_Confidence": 0.83,
+    "Decision": "Manage by Agent",
+    "Escalated_To": null,
+    "Routing": {},
+    "Timestamp": "2025-08-09 07:42:09",
+    "Notes": "Auto-logged via triage module."
+  },
+  "Case_031": {
+    "Patient_ID": "Benchmark_P2",
+    "Visit_ID": "V002",
+    "Symptoms": [
+      "Chest pain and shortness of breath"
+    ],
+    "Severity_Score": 9,
+    "Agent_Confidence": 0.89,
+    "Decision": "Escalate to Doctor",
+    "Escalated_To": "Dr. Carlos Martinez",
+    "Routing": {
+      "Doctor_ID": "Doctor_2",
+      "Doctor_Name": "Dr. Carlos Martinez",
+      "Specialty": "Cardiology",
+      "Availability": "Available",
+      "OPD_Route": {
+        "Mode": "Physical",
+        "Room_ID": "Room_204",
+        "Block": "B",
+        "Next_Available_Slot": "2025-08-08 10:00"
+      }
+    },
+    "Timestamp": "2025-08-09 07:42:10",
+    "Notes": "Auto-logged via triage module."
+  },
+  "Case_032": {
+    "Patient_ID": "Benchmark_P3",
+    "Visit_ID": "V002",
+    "Symptoms": [
+      "Stiff neck and severe headache"
+    ],
+    "Severity_Score": 9,
+    "Agent_Confidence": 0.8,
+    "Decision": "Escalate to Doctor",
+    "Escalated_To": "Dr. James O'Connor",
+    "Routing": {
+      "Doctor_ID": "Doctor_6",
+      "Doctor_Name": "Dr. James O'Connor",
+      "Specialty": "Neurology",
+      "Availability": "Available",
+      "OPD_Route": {
+        "Mode": "Physical",
+        "Room_ID": "Room_215",
+        "Block": "F",
+        "Next_Available_Slot": "2025-08-08 10:00"
+      }
+    },
+    "Timestamp": "2025-08-09 07:42:11",
+    "Notes": "Auto-logged via triage module."
+  },
+  "Case_033": {
+    "Patient_ID": "Benchmark_P4",
+    "Visit_ID": "V002",
+    "Symptoms": [
+      "Skin rash with itching"
+    ],
+    "Severity_Score": 5,
+    "Agent_Confidence": 0.5,
+    "Decision": "Escalate to Doctor",
+    "Escalated_To": "Dr. Fatima Al-Mansoori",
+    "Routing": {
+      "Doctor_ID": "Doctor_5",
+      "Doctor_Name": "Dr. Fatima Al-Mansoori",
+      "Specialty": "Dermatology",
+      "Availability": "Available",
+      "OPD_Route": {
+        "Mode": "Physical",
+        "Room_ID": "Room_112",
+        "Block": "E",
+        "Next_Available_Slot": "2025-08-08 09:00"
+      }
+    },
+    "Timestamp": "2025-08-09 07:42:13",
+    "Notes": "Auto-logged via triage module."
+  },
+  "Case_034": {
+    "Patient_ID": "Benchmark_P5",
+    "Visit_ID": "V002",
+    "Symptoms": [
+      "Ear pain and hearing loss"
+    ],
+    "Severity_Score": 1,
+    "Agent_Confidence": 0.8,
+    "Decision": "Manage by Agent",
+    "Escalated_To": null,
+    "Routing": {},
+    "Timestamp": "2025-08-09 07:42:14",
+    "Notes": "Auto-logged via triage module."
+  },
+  "Case_035": {
+    "Patient_ID": "Benchmark_P6",
+    "Visit_ID": "V002",
+    "Symptoms": [
+      "Abdominal pain and diarrhea with dehydration"
+    ],
+    "Severity_Score": 7,
+    "Agent_Confidence": 0.67,
+    "Decision": "Escalate to Doctor",
+    "Escalated_To": "Dr. Aisha Rahman",
+    "Routing": {
+      "Doctor_ID": "Doctor_1",
+      "Doctor_Name": "Dr. Aisha Rahman",
+      "Specialty": "General Medicine",
+      "Availability": "Available",
+      "OPD_Route": {
+        "Mode": "Physical (Next Slot)",
+        "Room_ID": "Room_101",
+        "Block": "A",
+        "Next_Available_Slot": "2025-08-09 09:00"
+      }
+    },
+    "Timestamp": "2025-08-09 07:42:15",
+    "Notes": "Auto-logged via triage module."
+  },
+  "Case_036": {
+    "Patient_ID": "Benchmark_P7",
+    "Visit_ID": "V002",
+    "Symptoms": [
+      "Sore throat and cough"
+    ],
+    "Severity_Score": 3,
+    "Agent_Confidence": 0.5,
+    "Decision": "Escalate to Doctor",
+    "Escalated_To": "Dr. Aisha Rahman",
+    "Routing": {
+      "Doctor_ID": "Doctor_1",
+      "Doctor_Name": "Dr. Aisha Rahman",
+      "Specialty": "General Medicine",
+      "Availability": "Available",
+      "OPD_Route": {
+        "Mode": "Physical (Next Slot)",
+        "Room_ID": "Room_101",
+        "Block": "A",
+        "Next_Available_Slot": "2025-08-09 09:00"
+      }
+    },
+    "Timestamp": "2025-08-09 07:42:16",
+    "Notes": "Auto-logged via triage module."
+  },
+  "Case_037": {
+    "Patient_ID": "PM_P1",
+    "Visit_ID": "V002",
+    "Symptoms": [
+      "Fever and cough for 2 days"
+    ],
+    "Severity_Score": 3,
+    "Agent_Confidence": 0.78,
+    "Decision": "Manage by Agent",
+    "Escalated_To": null,
+    "Routing": {},
+    "Timestamp": "2025-08-09 07:42:19",
+    "Notes": "Auto-logged via triage module."
+  },
+  "Case_038": {
+    "Patient_ID": "PM_P2",
+    "Visit_ID": "V002",
+    "Symptoms": [
+      "Mild sore throat and runny nose"
+    ],
+    "Severity_Score": 3,
+    "Agent_Confidence": 0.33,
+    "Decision": "Escalate to Doctor",
+    "Escalated_To": "Dr. Aisha Rahman",
+    "Routing": {
+      "Doctor_ID": "Doctor_1",
+      "Doctor_Name": "Dr. Aisha Rahman",
+      "Specialty": "General Medicine",
+      "Availability": "Available",
+      "OPD_Route": {
+        "Mode": "Physical (Next Slot)",
+        "Room_ID": "Room_101",
+        "Block": "A",
+        "Next_Available_Slot": "2025-08-09 09:00"
+      }
+    },
+    "Timestamp": "2025-08-09 07:42:20",
+    "Notes": "Auto-logged via triage module."
+  },
+  "Case_039": {
+    "Patient_ID": "PM_P3",
+    "Visit_ID": "V002",
+    "Symptoms": [
+      "Back pain and stiffness"
+    ],
+    "Severity_Score": 1,
+    "Agent_Confidence": 0.83,
+    "Decision": "Manage by Agent",
+    "Escalated_To": null,
+    "Routing": {},
+    "Timestamp": "2025-08-09 07:42:22",
+    "Notes": "Auto-logged via triage module."
+  },
+  "Case_040": {
+    "Patient_ID": "PM_P4",
+    "Visit_ID": "V002",
+    "Symptoms": [
+      "Skin rash and itching"
+    ],
+    "Severity_Score": 5,
+    "Agent_Confidence": 0.67,
+    "Decision": "Escalate to Doctor",
+    "Escalated_To": "Dr. Fatima Al-Mansoori",
+    "Routing": {
+      "Doctor_ID": "Doctor_5",
+      "Doctor_Name": "Dr. Fatima Al-Mansoori",
+      "Specialty": "Dermatology",
+      "Availability": "Available",
+      "OPD_Route": {
+        "Mode": "Physical",
+        "Room_ID": "Room_112",
+        "Block": "E",
+        "Next_Available_Slot": "2025-08-08 09:00"
+      }
+    },
+    "Timestamp": "2025-08-09 07:42:22",
+    "Notes": "Auto-logged via triage module."
+  },
+  "Case_041": {
+    "Patient_ID": "PM_P5",
+    "Visit_ID": "V002",
+    "Symptoms": [
+      "Ear pain and reduced hearing"
+    ],
+    "Severity_Score": 1,
+    "Agent_Confidence": 0.67,
+    "Decision": "Escalate to Doctor",
+    "Escalated_To": "Dr. Michael Roberts",
+    "Routing": {
+      "Doctor_ID": "Doctor_8",
+      "Doctor_Name": "Dr. Michael Roberts",
+      "Specialty": "ENT (Ear, Nose, Throat)",
+      "Availability": "Available",
+      "OPD_Route": {
+        "Mode": "Physical",
+        "Room_ID": "Room_118",
+        "Block": "H",
+        "Next_Available_Slot": "2025-08-08 08:00"
+      }
+    },
+    "Timestamp": "2025-08-09 07:42:23",
+    "Notes": "Auto-logged via triage module."
+  },
+  "Case_042": {
+    "Patient_ID": "PM_P6",
+    "Visit_ID": "V002",
+    "Symptoms": [
+      "High fever and chills"
+    ],
+    "Severity_Score": 5,
+    "Agent_Confidence": 1.0,
+    "Decision": "Manage by Agent",
+    "Escalated_To": null,
+    "Routing": {},
+    "Timestamp": "2025-08-09 07:42:24",
+    "Notes": "Auto-logged via triage module."
+  },
+  "Case_043": {
+    "Patient_ID": "PM_P7",
+    "Visit_ID": "V002",
+    "Symptoms": [
+      "Abdominal pain and diarrhea"
+    ],
+    "Severity_Score": 1,
+    "Agent_Confidence": 1.0,
+    "Decision": "Manage by Agent",
+    "Escalated_To": null,
+    "Routing": {},
+    "Timestamp": "2025-08-09 07:42:25",
+    "Notes": "Auto-logged via triage module."
+  },
+  "Case_044": {
+    "Patient_ID": "PM_P8",
+    "Visit_ID": "V002",
+    "Symptoms": [
+      "Headache and dizziness"
+    ],
+    "Severity_Score": 3,
+    "Agent_Confidence": 0.67,
+    "Decision": "Escalate to Doctor",
+    "Escalated_To": "Dr. James O'Connor",
+    "Routing": {
+      "Doctor_ID": "Doctor_6",
+      "Doctor_Name": "Dr. James O'Connor",
+      "Specialty": "Neurology",
+      "Availability": "Available",
+      "OPD_Route": {
+        "Mode": "Physical",
+        "Room_ID": "Room_215",
+        "Block": "F",
+        "Next_Available_Slot": "2025-08-08 10:00"
+      }
+    },
+    "Timestamp": "2025-08-09 07:42:27",
+    "Notes": "Auto-logged via triage module."
+  },
+  "Case_045": {
+    "Patient_ID": "PM_P9",
+    "Visit_ID": "V002",
+    "Symptoms": [
+      "Shortness of breath"
+    ],
+    "Severity_Score": 9,
+    "Agent_Confidence": 0.67,
+    "Decision": "Escalate to Doctor",
+    "Escalated_To": "Dr. Carlos Martinez",
+    "Routing": {
+      "Doctor_ID": "Doctor_2",
+      "Doctor_Name": "Dr. Carlos Martinez",
+      "Specialty": "Cardiology",
+      "Availability": "Available",
+      "OPD_Route": {
+        "Mode": "Physical",
+        "Room_ID": "Room_204",
+        "Block": "B",
+        "Next_Available_Slot": "2025-08-08 10:00"
+      }
+    },
+    "Timestamp": "2025-08-09 07:42:28",
+    "Notes": "Auto-logged via triage module."
+  },
+  "Case_046": {
+    "Patient_ID": "PM_P10",
+    "Visit_ID": "V002",
+    "Symptoms": [
+      "Joint pain and swelling"
+    ],
+    "Severity_Score": 1,
+    "Agent_Confidence": 1.0,
+    "Decision": "Manage by Agent",
+    "Escalated_To": null,
+    "Routing": {},
+    "Timestamp": "2025-08-09 07:42:29",
+    "Notes": "Auto-logged via triage module."
+  },
+  "Case_047": {
+    "Patient_ID": "HospitalOwner_Demo_1",
+    "Visit_ID": "V002",
+    "Symptoms": [
+      "High fever",
+      "stiff neck",
+      "severe headache"
+    ],
+    "Severity_Score": 9,
+    "Agent_Confidence": 0.78,
+    "Decision": "Escalate to Doctor",
+    "Escalated_To": "Dr. James O'Connor",
+    "Routing": {
+      "Doctor_ID": "Doctor_6",
+      "Doctor_Name": "Dr. James O'Connor",
+      "Specialty": "Neurology",
+      "Availability": "Available",
+      "OPD_Route": {
+        "Mode": "Physical",
+        "Room_ID": "Room_215",
+        "Block": "F",
+        "Next_Available_Slot": "2025-08-08 10:00"
+      }
+    },
+    "Timestamp": "2025-08-09 07:42:47",
+    "Notes": "Auto-logged via triage module."
+  },
+  "Case_048": {
+    "Patient_ID": "Benchmark_P1",
+    "Visit_ID": "V003",
+    "Symptoms": [
+      "High fever",
+      "chills",
+      "sweating"
+    ],
+    "Severity_Score": 5,
+    "Agent_Confidence": 0.83,
+    "Decision": "Manage by Agent",
+    "Escalated_To": null,
+    "Routing": {},
+    "Timestamp": "2025-08-09 08:13:34",
+    "Notes": "Auto-logged via triage module."
+  },
+  "Case_049": {
+    "Patient_ID": "Benchmark_P2",
+    "Visit_ID": "V003",
+    "Symptoms": [
+      "Chest pain and shortness of breath"
+    ],
+    "Severity_Score": 9,
+    "Agent_Confidence": 0.89,
+    "Decision": "Escalate to Doctor",
+    "Escalated_To": "Dr. Carlos Martinez",
+    "Routing": {
+      "Doctor_ID": "Doctor_2",
+      "Doctor_Name": "Dr. Carlos Martinez",
+      "Specialty": "Cardiology",
+      "Availability": "Available",
+      "OPD_Route": {
+        "Mode": "Physical",
+        "Room_ID": "Room_204",
+        "Block": "B",
+        "Next_Available_Slot": "2025-08-08 10:00"
+      }
+    },
+    "Timestamp": "2025-08-09 08:13:35",
+    "Notes": "Auto-logged via triage module."
+  },
+  "Case_050": {
+    "Patient_ID": "Benchmark_P3",
+    "Visit_ID": "V003",
+    "Symptoms": [
+      "Stiff neck and severe headache"
+    ],
+    "Severity_Score": 9,
+    "Agent_Confidence": 0.8,
+    "Decision": "Escalate to Doctor",
+    "Escalated_To": "Dr. James O'Connor",
+    "Routing": {
+      "Doctor_ID": "Doctor_6",
+      "Doctor_Name": "Dr. James O'Connor",
+      "Specialty": "Neurology",
+      "Availability": "Available",
+      "OPD_Route": {
+        "Mode": "Physical",
+        "Room_ID": "Room_215",
+        "Block": "F",
+        "Next_Available_Slot": "2025-08-08 10:00"
+      }
+    },
+    "Timestamp": "2025-08-09 08:13:37",
+    "Notes": "Auto-logged via triage module."
+  },
+  "Case_051": {
+    "Patient_ID": "Benchmark_P4",
+    "Visit_ID": "V003",
+    "Symptoms": [
+      "Skin rash with itching"
+    ],
+    "Severity_Score": 5,
+    "Agent_Confidence": 0.5,
+    "Decision": "Escalate to Doctor",
+    "Escalated_To": "Dr. Fatima Al-Mansoori",
+    "Routing": {
+      "Doctor_ID": "Doctor_5",
+      "Doctor_Name": "Dr. Fatima Al-Mansoori",
+      "Specialty": "Dermatology",
+      "Availability": "Available",
+      "OPD_Route": {
+        "Mode": "Physical",
+        "Room_ID": "Room_112",
+        "Block": "E",
+        "Next_Available_Slot": "2025-08-08 09:00"
+      }
+    },
+    "Timestamp": "2025-08-09 08:13:38",
+    "Notes": "Auto-logged via triage module."
+  },
+  "Case_052": {
+    "Patient_ID": "Benchmark_P5",
+    "Visit_ID": "V003",
+    "Symptoms": [
+      "Ear pain and hearing loss"
+    ],
+    "Severity_Score": 1,
+    "Agent_Confidence": 0.8,
+    "Decision": "Manage by Agent",
+    "Escalated_To": null,
+    "Routing": {},
+    "Timestamp": "2025-08-09 08:13:39",
+    "Notes": "Auto-logged via triage module."
+  },
+  "Case_053": {
+    "Patient_ID": "Benchmark_P6",
+    "Visit_ID": "V003",
+    "Symptoms": [
+      "Abdominal pain and diarrhea with dehydration"
+    ],
+    "Severity_Score": 7,
+    "Agent_Confidence": 0.67,
+    "Decision": "Escalate to Doctor",
+    "Escalated_To": "Dr. Aisha Rahman",
+    "Routing": {
+      "Doctor_ID": "Doctor_1",
+      "Doctor_Name": "Dr. Aisha Rahman",
+      "Specialty": "General Medicine",
+      "Availability": "Available",
+      "OPD_Route": {
+        "Mode": "Physical (Next Slot)",
+        "Room_ID": "Room_101",
+        "Block": "A",
+        "Next_Available_Slot": "2025-08-09 09:00"
+      }
+    },
+    "Timestamp": "2025-08-09 08:13:39",
+    "Notes": "Auto-logged via triage module."
+  },
+  "Case_054": {
+    "Patient_ID": "Benchmark_P7",
+    "Visit_ID": "V003",
+    "Symptoms": [
+      "Sore throat and cough"
+    ],
+    "Severity_Score": 3,
+    "Agent_Confidence": 0.5,
+    "Decision": "Escalate to Doctor",
+    "Escalated_To": "Dr. Aisha Rahman",
+    "Routing": {
+      "Doctor_ID": "Doctor_1",
+      "Doctor_Name": "Dr. Aisha Rahman",
+      "Specialty": "General Medicine",
+      "Availability": "Available",
+      "OPD_Route": {
+        "Mode": "Physical (Next Slot)",
+        "Room_ID": "Room_101",
+        "Block": "A",
+        "Next_Available_Slot": "2025-08-09 09:00"
+      }
+    },
+    "Timestamp": "2025-08-09 08:13:42",
+    "Notes": "Auto-logged via triage module."
+  },
+  "Case_055": {
+    "Patient_ID": "Benchmark_P1",
+    "Visit_ID": "V004",
+    "Symptoms": [
+      "High fever",
+      "chills",
+      "sweating"
+    ],
+    "Severity_Score": 5,
+    "Agent_Confidence": 0.83,
+    "Decision": "Manage by Agent",
+    "Escalated_To": null,
+    "Routing": {},
+    "Timestamp": "2025-08-16 20:48:14",
+    "Notes": "Auto-logged via triage module."
+  },
+  "Case_056": {
+    "Patient_ID": "Benchmark_P2",
+    "Visit_ID": "V004",
+    "Symptoms": [
+      "Chest pain and shortness of breath"
+    ],
+    "Severity_Score": 9,
+    "Agent_Confidence": 0.89,
+    "Decision": "Escalate to Doctor",
+    "Escalated_To": "Dr. Carlos Martinez",
+    "Routing": {
+      "Doctor_ID": "Doctor_2",
+      "Doctor_Name": "Dr. Carlos Martinez",
+      "Specialty": "Cardiology",
+      "Availability": "Available",
+      "OPD_Route": {
+        "Mode": "Physical",
+        "Room_ID": "Room_204",
+        "Block": "B",
+        "Next_Available_Slot": "2025-08-08 10:00"
+      }
+    },
+    "Timestamp": "2025-08-16 20:48:16",
+    "Notes": "Auto-logged via triage module."
+  },
+  "Case_057": {
+    "Patient_ID": "Benchmark_P3",
+    "Visit_ID": "V004",
+    "Symptoms": [
+      "Stiff neck and severe headache"
+    ],
+    "Severity_Score": 9,
+    "Agent_Confidence": 0.8,
+    "Decision": "Escalate to Doctor",
+    "Escalated_To": "Dr. James O'Connor",
+    "Routing": {
+      "Doctor_ID": "Doctor_6",
+      "Doctor_Name": "Dr. James O'Connor",
+      "Specialty": "Neurology",
+      "Availability": "Available",
+      "OPD_Route": {
+        "Mode": "Physical",
+        "Room_ID": "Room_215",
+        "Block": "F",
+        "Next_Available_Slot": "2025-08-08 10:00"
+      }
+    },
+    "Timestamp": "2025-08-16 20:48:17",
+    "Notes": "Auto-logged via triage module."
+  },
+  "Case_058": {
+    "Patient_ID": "Benchmark_P4",
+    "Visit_ID": "V004",
+    "Symptoms": [
+      "Skin rash with itching"
+    ],
+    "Severity_Score": 5,
+    "Agent_Confidence": 0.5,
+    "Decision": "Escalate to Doctor",
+    "Escalated_To": "Dr. Fatima Al-Mansoori",
+    "Routing": {
+      "Doctor_ID": "Doctor_5",
+      "Doctor_Name": "Dr. Fatima Al-Mansoori",
+      "Specialty": "Dermatology",
+      "Availability": "Available",
+      "OPD_Route": {
+        "Mode": "Physical",
+        "Room_ID": "Room_112",
+        "Block": "E",
+        "Next_Available_Slot": "2025-08-08 09:00"
+      }
+    },
+    "Timestamp": "2025-08-16 20:48:18",
+    "Notes": "Auto-logged via triage module."
+  },
+  "Case_059": {
+    "Patient_ID": "Benchmark_P5",
+    "Visit_ID": "V004",
+    "Symptoms": [
+      "Ear pain and hearing loss"
+    ],
+    "Severity_Score": 1,
+    "Agent_Confidence": 0.8,
+    "Decision": "Manage by Agent",
+    "Escalated_To": null,
+    "Routing": {},
+    "Timestamp": "2025-08-16 20:48:19",
+    "Notes": "Auto-logged via triage module."
+  },
+  "Case_060": {
+    "Patient_ID": "Benchmark_P6",
+    "Visit_ID": "V004",
+    "Symptoms": [
+      "Abdominal pain and diarrhea with dehydration"
+    ],
+    "Severity_Score": 7,
+    "Agent_Confidence": 0.67,
+    "Decision": "Escalate to Doctor",
+    "Escalated_To": "Dr. Aisha Rahman",
+    "Routing": {
+      "Doctor_ID": "Doctor_1",
+      "Doctor_Name": "Dr. Aisha Rahman",
+      "Specialty": "General Medicine",
+      "Availability": "Available",
+      "OPD_Route": {
+        "Mode": "Physical (Next Slot)",
+        "Room_ID": "Room_101",
+        "Block": "A",
+        "Next_Available_Slot": "2025-08-09 09:00"
+      }
+    },
+    "Timestamp": "2025-08-16 20:48:20",
+    "Notes": "Auto-logged via triage module."
+  },
+  "Case_061": {
+    "Patient_ID": "Benchmark_P7",
+    "Visit_ID": "V004",
+    "Symptoms": [
+      "Sore throat and cough"
+    ],
+    "Severity_Score": 3,
+    "Agent_Confidence": 0.5,
+    "Decision": "Escalate to Doctor",
+    "Escalated_To": "Dr. Aisha Rahman",
+    "Routing": {
+      "Doctor_ID": "Doctor_1",
+      "Doctor_Name": "Dr. Aisha Rahman",
+      "Specialty": "General Medicine",
+      "Availability": "Available",
+      "OPD_Route": {
+        "Mode": "Physical (Next Slot)",
+        "Room_ID": "Room_101",
+        "Block": "A",
+        "Next_Available_Slot": "2025-08-09 09:00"
+      }
+    },
+    "Timestamp": "2025-08-16 20:48:22",
+    "Notes": "Auto-logged via triage module."
+  },
+  "Case_062": {
+    "Patient_ID": "Benchmark_P1",
+    "Visit_ID": "V005",
+    "Symptoms": [
+      "High fever",
+      "chills",
+      "sweating"
+    ],
+    "Severity_Score": 5,
+    "Agent_Confidence": 0.83,
+    "Decision": "Manage by Agent",
+    "Escalated_To": null,
+    "Routing": {},
+    "Timestamp": "2025-08-18 23:06:05",
+    "Notes": "Auto-logged via triage module."
+  },
+  "Case_063": {
+    "Patient_ID": "Benchmark_P2",
+    "Visit_ID": "V005",
+    "Symptoms": [
+      "Chest pain and shortness of breath"
+    ],
+    "Severity_Score": 9,
+    "Agent_Confidence": 0.89,
+    "Decision": "Escalate to Doctor",
+    "Escalated_To": "Dr. Carlos Martinez",
+    "Routing": {
+      "Doctor_ID": "Doctor_2",
+      "Doctor_Name": "Dr. Carlos Martinez",
+      "Specialty": "Cardiology",
+      "Availability": "Available",
+      "OPD_Route": {
+        "Mode": "Physical",
+        "Room_ID": "Room_204",
+        "Block": "B",
+        "Next_Available_Slot": "2025-08-08 10:00"
+      }
+    },
+    "Timestamp": "2025-08-18 23:06:07",
+    "Notes": "Auto-logged via triage module."
+  },
+  "Case_064": {
+    "Patient_ID": "Benchmark_P3",
+    "Visit_ID": "V005",
+    "Symptoms": [
+      "Stiff neck and severe headache"
+    ],
+    "Severity_Score": 9,
+    "Agent_Confidence": 0.8,
+    "Decision": "Escalate to Doctor",
+    "Escalated_To": "Dr. James O'Connor",
+    "Routing": {
+      "Doctor_ID": "Doctor_6",
+      "Doctor_Name": "Dr. James O'Connor",
+      "Specialty": "Neurology",
+      "Availability": "Available",
+      "OPD_Route": {
+        "Mode": "Physical",
+        "Room_ID": "Room_215",
+        "Block": "F",
+        "Next_Available_Slot": "2025-08-08 10:00"
+      }
+    },
+    "Timestamp": "2025-08-18 23:06:08",
+    "Notes": "Auto-logged via triage module."
+  },
+  "Case_065": {
+    "Patient_ID": "Benchmark_P4",
+    "Visit_ID": "V005",
+    "Symptoms": [
+      "Skin rash with itching"
+    ],
+    "Severity_Score": 5,
+    "Agent_Confidence": 0.5,
+    "Decision": "Escalate to Doctor",
+    "Escalated_To": "Dr. Fatima Al-Mansoori",
+    "Routing": {
+      "Doctor_ID": "Doctor_5",
+      "Doctor_Name": "Dr. Fatima Al-Mansoori",
+      "Specialty": "Dermatology",
+      "Availability": "Available",
+      "OPD_Route": {
+        "Mode": "Physical",
+        "Room_ID": "Room_112",
+        "Block": "E",
+        "Next_Available_Slot": "2025-08-08 09:00"
+      }
+    },
+    "Timestamp": "2025-08-18 23:06:10",
+    "Notes": "Auto-logged via triage module."
+  },
+  "Case_066": {
+    "Patient_ID": "Benchmark_P5",
+    "Visit_ID": "V005",
+    "Symptoms": [
+      "Ear pain and hearing loss"
+    ],
+    "Severity_Score": 1,
+    "Agent_Confidence": 0.8,
+    "Decision": "Manage by Agent",
+    "Escalated_To": null,
+    "Routing": {},
+    "Timestamp": "2025-08-18 23:06:11",
+    "Notes": "Auto-logged via triage module."
+  },
+  "Case_067": {
+    "Patient_ID": "Benchmark_P6",
+    "Visit_ID": "V005",
+    "Symptoms": [
+      "Abdominal pain and diarrhea with dehydration"
+    ],
+    "Severity_Score": 7,
+    "Agent_Confidence": 0.67,
+    "Decision": "Escalate to Doctor",
+    "Escalated_To": "Dr. Aisha Rahman",
+    "Routing": {
+      "Doctor_ID": "Doctor_1",
+      "Doctor_Name": "Dr. Aisha Rahman",
+      "Specialty": "General Medicine",
+      "Availability": "Available",
+      "OPD_Route": {
+        "Mode": "Physical (Next Slot)",
+        "Room_ID": "Room_101",
+        "Block": "A",
+        "Next_Available_Slot": "2025-08-09 09:00"
+      }
+    },
+    "Timestamp": "2025-08-18 23:06:12",
+    "Notes": "Auto-logged via triage module."
+  },
+  "Case_068": {
+    "Patient_ID": "Benchmark_P7",
+    "Visit_ID": "V005",
+    "Symptoms": [
+      "Sore throat and cough"
+    ],
+    "Severity_Score": 3,
+    "Agent_Confidence": 0.5,
+    "Decision": "Escalate to Doctor",
+    "Escalated_To": "Dr. Aisha Rahman",
+    "Routing": {
+      "Doctor_ID": "Doctor_1",
+      "Doctor_Name": "Dr. Aisha Rahman",
+      "Specialty": "General Medicine",
+      "Availability": "Available",
+      "OPD_Route": {
+        "Mode": "Physical (Next Slot)",
+        "Room_ID": "Room_101",
+        "Block": "A",
+        "Next_Available_Slot": "2025-08-09 09:00"
+      }
+    },
+    "Timestamp": "2025-08-18 23:06:14",
+    "Notes": "Auto-logged via triage module."
+  },
+  "Case_069": {
+    "Patient_ID": "Benchmark_P1",
+    "Visit_ID": "V006",
+    "Symptoms": [
+      "High fever",
+      "chills",
+      "sweating"
+    ],
+    "Severity_Score": 5,
+    "Agent_Confidence": 0.83,
+    "Decision": "Manage by Agent",
+    "Escalated_To": null,
+    "Routing": {},
+    "Timestamp": "2025-08-19 00:20:08",
+    "Notes": "Auto-logged via triage module."
+  },
+  "Case_070": {
+    "Patient_ID": "Benchmark_P2",
+    "Visit_ID": "V006",
+    "Symptoms": [
+      "Chest pain and shortness of breath"
+    ],
+    "Severity_Score": 9,
+    "Agent_Confidence": 0.89,
+    "Decision": "Escalate to Doctor",
+    "Escalated_To": "Dr. Carlos Martinez",
+    "Routing": {
+      "Doctor_ID": "Doctor_2",
+      "Doctor_Name": "Dr. Carlos Martinez",
+      "Specialty": "Cardiology",
+      "Availability": "Available",
+      "OPD_Route": {
+        "Mode": "Physical",
+        "Room_ID": "Room_204",
+        "Block": "B",
+        "Next_Available_Slot": "2025-08-08 10:00"
+      }
+    },
+    "Timestamp": "2025-08-19 00:20:09",
+    "Notes": "Auto-logged via triage module."
+  },
+  "Case_071": {
+    "Patient_ID": "Benchmark_P3",
+    "Visit_ID": "V006",
+    "Symptoms": [
+      "Stiff neck and severe headache"
+    ],
+    "Severity_Score": 9,
+    "Agent_Confidence": 0.8,
+    "Decision": "Escalate to Doctor",
+    "Escalated_To": "Dr. James O'Connor",
+    "Routing": {
+      "Doctor_ID": "Doctor_6",
+      "Doctor_Name": "Dr. James O'Connor",
+      "Specialty": "Neurology",
+      "Availability": "Available",
+      "OPD_Route": {
+        "Mode": "Physical",
+        "Room_ID": "Room_215",
+        "Block": "F",
+        "Next_Available_Slot": "2025-08-08 10:00"
+      }
+    },
+    "Timestamp": "2025-08-19 00:20:11",
+    "Notes": "Auto-logged via triage module."
+  },
+  "Case_072": {
+    "Patient_ID": "Benchmark_P4",
+    "Visit_ID": "V006",
+    "Symptoms": [
+      "Skin rash with itching"
+    ],
+    "Severity_Score": 5,
+    "Agent_Confidence": 0.5,
+    "Decision": "Escalate to Doctor",
+    "Escalated_To": "Dr. Fatima Al-Mansoori",
+    "Routing": {
+      "Doctor_ID": "Doctor_5",
+      "Doctor_Name": "Dr. Fatima Al-Mansoori",
+      "Specialty": "Dermatology",
+      "Availability": "Available",
+      "OPD_Route": {
+        "Mode": "Physical",
+        "Room_ID": "Room_112",
+        "Block": "E",
+        "Next_Available_Slot": "2025-08-08 09:00"
+      }
+    },
+    "Timestamp": "2025-08-19 00:20:12",
+    "Notes": "Auto-logged via triage module."
+  },
+  "Case_073": {
+    "Patient_ID": "Benchmark_P5",
+    "Visit_ID": "V006",
+    "Symptoms": [
+      "Ear pain and hearing loss"
+    ],
+    "Severity_Score": 1,
+    "Agent_Confidence": 0.8,
+    "Decision": "Manage by Agent",
+    "Escalated_To": null,
+    "Routing": {},
+    "Timestamp": "2025-08-19 00:20:13",
+    "Notes": "Auto-logged via triage module."
+  },
+  "Case_074": {
+    "Patient_ID": "Benchmark_P6",
+    "Visit_ID": "V006",
+    "Symptoms": [
+      "Abdominal pain and diarrhea with dehydration"
+    ],
+    "Severity_Score": 7,
+    "Agent_Confidence": 0.67,
+    "Decision": "Escalate to Doctor",
+    "Escalated_To": "Dr. Aisha Rahman",
+    "Routing": {
+      "Doctor_ID": "Doctor_1",
+      "Doctor_Name": "Dr. Aisha Rahman",
+      "Specialty": "General Medicine",
+      "Availability": "Available",
+      "OPD_Route": {
+        "Mode": "Physical (Next Slot)",
+        "Room_ID": "Room_101",
+        "Block": "A",
+        "Next_Available_Slot": "2025-08-09 09:00"
+      }
+    },
+    "Timestamp": "2025-08-19 00:20:14",
+    "Notes": "Auto-logged via triage module."
+  },
+  "Case_075": {
+    "Patient_ID": "Benchmark_P7",
+    "Visit_ID": "V006",
+    "Symptoms": [
+      "Sore throat and cough"
+    ],
+    "Severity_Score": 3,
+    "Agent_Confidence": 0.5,
+    "Decision": "Escalate to Doctor",
+    "Escalated_To": "Dr. Aisha Rahman",
+    "Routing": {
+      "Doctor_ID": "Doctor_1",
+      "Doctor_Name": "Dr. Aisha Rahman",
+      "Specialty": "General Medicine",
+      "Availability": "Available",
+      "OPD_Route": {
+        "Mode": "Physical (Next Slot)",
+        "Room_ID": "Room_101",
+        "Block": "A",
+        "Next_Available_Slot": "2025-08-09 09:00"
+      }
+    },
+    "Timestamp": "2025-08-19 00:20:15",
+    "Notes": "Auto-logged via triage module."
+  },
+  "Case_076": {
+    "Patient_ID": "PM_P1",
+    "Visit_ID": "V003",
+    "Symptoms": [
+      "Fever and cough for 2 days"
+    ],
+    "Severity_Score": 3,
+    "Agent_Confidence": 0.78,
+    "Decision": "Manage by Agent",
+    "Escalated_To": null,
+    "Routing": {},
+    "Timestamp": "2025-08-19 00:20:18",
+    "Notes": "Auto-logged via triage module."
+  },
+  "Case_077": {
+    "Patient_ID": "PM_P2",
+    "Visit_ID": "V003",
+    "Symptoms": [
+      "Mild sore throat and runny nose"
+    ],
+    "Severity_Score": 3,
+    "Agent_Confidence": 0.33,
+    "Decision": "Escalate to Doctor",
+    "Escalated_To": "Dr. Aisha Rahman",
+    "Routing": {
+      "Doctor_ID": "Doctor_1",
+      "Doctor_Name": "Dr. Aisha Rahman",
+      "Specialty": "General Medicine",
+      "Availability": "Available",
+      "OPD_Route": {
+        "Mode": "Physical (Next Slot)",
+        "Room_ID": "Room_101",
+        "Block": "A",
+        "Next_Available_Slot": "2025-08-09 09:00"
+      }
+    },
+    "Timestamp": "2025-08-19 00:20:20",
+    "Notes": "Auto-logged via triage module."
+  },
+  "Case_078": {
+    "Patient_ID": "PM_P3",
+    "Visit_ID": "V003",
+    "Symptoms": [
+      "Back pain and stiffness"
+    ],
+    "Severity_Score": 1,
+    "Agent_Confidence": 0.83,
+    "Decision": "Manage by Agent",
+    "Escalated_To": null,
+    "Routing": {},
+    "Timestamp": "2025-08-19 00:20:22",
+    "Notes": "Auto-logged via triage module."
+  },
+  "Case_079": {
+    "Patient_ID": "PM_P4",
+    "Visit_ID": "V003",
+    "Symptoms": [
+      "Skin rash and itching"
+    ],
+    "Severity_Score": 5,
+    "Agent_Confidence": 0.67,
+    "Decision": "Escalate to Doctor",
+    "Escalated_To": "Dr. Fatima Al-Mansoori",
+    "Routing": {
+      "Doctor_ID": "Doctor_5",
+      "Doctor_Name": "Dr. Fatima Al-Mansoori",
+      "Specialty": "Dermatology",
+      "Availability": "Available",
+      "OPD_Route": {
+        "Mode": "Physical",
+        "Room_ID": "Room_112",
+        "Block": "E",
+        "Next_Available_Slot": "2025-08-08 09:00"
+      }
+    },
+    "Timestamp": "2025-08-19 00:20:23",
+    "Notes": "Auto-logged via triage module."
+  },
+  "Case_080": {
+    "Patient_ID": "PM_P5",
+    "Visit_ID": "V003",
+    "Symptoms": [
+      "Ear pain and reduced hearing"
+    ],
+    "Severity_Score": 1,
+    "Agent_Confidence": 0.67,
+    "Decision": "Escalate to Doctor",
+    "Escalated_To": "Dr. Michael Roberts",
+    "Routing": {
+      "Doctor_ID": "Doctor_8",
+      "Doctor_Name": "Dr. Michael Roberts",
+      "Specialty": "ENT (Ear, Nose, Throat)",
+      "Availability": "Available",
+      "OPD_Route": {
+        "Mode": "Physical",
+        "Room_ID": "Room_118",
+        "Block": "H",
+        "Next_Available_Slot": "2025-08-08 08:00"
+      }
+    },
+    "Timestamp": "2025-08-19 00:20:24",
+    "Notes": "Auto-logged via triage module."
+  },
+  "Case_081": {
+    "Patient_ID": "PM_P6",
+    "Visit_ID": "V003",
+    "Symptoms": [
+      "High fever and chills"
+    ],
+    "Severity_Score": 5,
+    "Agent_Confidence": 1.0,
+    "Decision": "Manage by Agent",
+    "Escalated_To": null,
+    "Routing": {},
+    "Timestamp": "2025-08-19 00:20:25",
+    "Notes": "Auto-logged via triage module."
+  },
+  "Case_082": {
+    "Patient_ID": "PM_P7",
+    "Visit_ID": "V003",
+    "Symptoms": [
+      "Abdominal pain and diarrhea"
+    ],
+    "Severity_Score": 1,
+    "Agent_Confidence": 1.0,
+    "Decision": "Manage by Agent",
+    "Escalated_To": null,
+    "Routing": {},
+    "Timestamp": "2025-08-19 00:20:28",
+    "Notes": "Auto-logged via triage module."
+  },
+  "Case_083": {
+    "Patient_ID": "PM_P8",
+    "Visit_ID": "V003",
+    "Symptoms": [
+      "Headache and dizziness"
+    ],
+    "Severity_Score": 3,
+    "Agent_Confidence": 0.67,
+    "Decision": "Escalate to Doctor",
+    "Escalated_To": "Dr. James O'Connor",
+    "Routing": {
+      "Doctor_ID": "Doctor_6",
+      "Doctor_Name": "Dr. James O'Connor",
+      "Specialty": "Neurology",
+      "Availability": "Available",
+      "OPD_Route": {
+        "Mode": "Physical",
+        "Room_ID": "Room_215",
+        "Block": "F",
+        "Next_Available_Slot": "2025-08-08 10:00"
+      }
+    },
+    "Timestamp": "2025-08-19 00:20:28",
+    "Notes": "Auto-logged via triage module."
+  },
+  "Case_084": {
+    "Patient_ID": "PM_P9",
+    "Visit_ID": "V003",
+    "Symptoms": [
+      "Shortness of breath"
+    ],
+    "Severity_Score": 9,
+    "Agent_Confidence": 0.67,
+    "Decision": "Escalate to Doctor",
+    "Escalated_To": "Dr. Carlos Martinez",
+    "Routing": {
+      "Doctor_ID": "Doctor_2",
+      "Doctor_Name": "Dr. Carlos Martinez",
+      "Specialty": "Cardiology",
+      "Availability": "Available",
+      "OPD_Route": {
+        "Mode": "Physical",
+        "Room_ID": "Room_204",
+        "Block": "B",
+        "Next_Available_Slot": "2025-08-08 10:00"
+      }
+    },
+    "Timestamp": "2025-08-19 00:20:30",
+    "Notes": "Auto-logged via triage module."
+  },
+  "Case_085": {
+    "Patient_ID": "PM_P10",
+    "Visit_ID": "V003",
+    "Symptoms": [
+      "Joint pain and swelling"
+    ],
+    "Severity_Score": 1,
+    "Agent_Confidence": 1.0,
+    "Decision": "Manage by Agent",
+    "Escalated_To": null,
+    "Routing": {},
+    "Timestamp": "2025-08-19 00:20:31",
+    "Notes": "Auto-logged via triage module."
+  },
+  "Case_086": {
+    "Patient_ID": "HospitalOwner_Demo_1",
+    "Visit_ID": "V003",
+    "Symptoms": [
+      "High fever",
+      "stiff neck",
+      "severe headache"
+    ],
+    "Severity_Score": 9,
+    "Agent_Confidence": 0.78,
+    "Decision": "Escalate to Doctor",
+    "Escalated_To": "Dr. James O'Connor",
+    "Routing": {
+      "Doctor_ID": "Doctor_6",
+      "Doctor_Name": "Dr. James O'Connor",
+      "Specialty": "Neurology",
+      "Availability": "Available",
+      "OPD_Route": {
+        "Mode": "Physical",
+        "Room_ID": "Room_215",
+        "Block": "F",
+        "Next_Available_Slot": "2025-08-08 10:00"
+      }
+    },
+    "Timestamp": "2025-08-19 00:21:06",
+    "Notes": "Auto-logged via triage module."
+  },
+  "Cases": {
+    "Case_001": {
+      "Patient_ID": "Benchmark_P1",
+      "Visit_ID": "V007",
+      "Symptoms": [
+        "High fever",
+        "chills",
+        "sweating"
+      ],
+      "Severity_Score": 5,
+      "Agent_Confidence": 1.0,
+      "Decision": "Manage by Agent",
+      "Escalated_To": null,
+      "Routing": {},
+      "Timestamp": "2025-08-19 01:46:32",
+      "Notes": "Auto-logged via triage module."
+    },
+    "Case_002": {
+      "Patient_ID": "Benchmark_P2",
+      "Visit_ID": "V007",
+      "Symptoms": [
+        "Chest pain and shortness of breath"
+      ],
+      "Severity_Score": 9,
+      "Agent_Confidence": 1.0,
+      "Decision": "Escalate to Doctor",
+      "Escalated_To": "Dr. Carlos Martinez",
+      "Routing": {
+        "Doctor_ID": "Doctor_2",
+        "Doctor_Name": "Dr. Carlos Martinez",
+        "Specialty": "Cardiology",
+        "Availability": "Available",
+        "OPD_Route": {
+          "Mode": "Physical",
+          "Room_ID": "Room_204",
+          "Block": "B",
+          "Next_Available_Slot": "2025-08-08 10:00"
+        }
+      },
+      "Timestamp": "2025-08-19 01:46:53",
+      "Notes": "Auto-logged via triage module."
+    },
+    "Case_003": {
+      "Patient_ID": "Benchmark_P3",
+      "Visit_ID": "V007",
+      "Symptoms": [
+        "Stiff neck and severe headache"
+      ],
+      "Severity_Score": 9,
+      "Agent_Confidence": 1.0,
+      "Decision": "Escalate to Doctor",
+      "Escalated_To": "Dr. James O'Connor",
+      "Routing": {
+        "Doctor_ID": "Doctor_6",
+        "Doctor_Name": "Dr. James O'Connor",
+        "Specialty": "Neurology",
+        "Availability": "Available",
+        "OPD_Route": {
+          "Mode": "Physical",
+          "Room_ID": "Room_215",
+          "Block": "F",
+          "Next_Available_Slot": "2025-08-08 10:00"
+        }
+      },
+      "Timestamp": "2025-08-19 01:47:13",
+      "Notes": "Auto-logged via triage module."
+    },
+    "Case_004": {
+      "Patient_ID": "Benchmark_P4",
+      "Visit_ID": "V007",
+      "Symptoms": [
+        "Skin rash with itching"
+      ],
+      "Severity_Score": 5,
+      "Agent_Confidence": 1.0,
+      "Decision": "Manage by Agent",
+      "Escalated_To": null,
+      "Routing": {},
+      "Timestamp": "2025-08-19 01:47:36",
+      "Notes": "Auto-logged via triage module."
+    },
+    "Case_005": {
+      "Patient_ID": "Benchmark_P5",
+      "Visit_ID": "V007",
+      "Symptoms": [
+        "Ear pain and hearing loss"
+      ],
+      "Severity_Score": 1,
+      "Agent_Confidence": 1.0,
+      "Decision": "Manage by Agent",
+      "Escalated_To": null,
+      "Routing": {},
+      "Timestamp": "2025-08-19 01:47:58",
+      "Notes": "Auto-logged via triage module."
+    },
+    "Case_006": {
+      "Patient_ID": "Benchmark_P6",
+      "Visit_ID": "V007",
+      "Symptoms": [
+        "Abdominal pain and diarrhea with dehydration"
+      ],
+      "Severity_Score": 7,
+      "Agent_Confidence": 1.0,
+      "Decision": "Escalate to Doctor",
+      "Escalated_To": "Dr. Aisha Rahman",
+      "Routing": {
+        "Doctor_ID": "Doctor_1",
+        "Doctor_Name": "Dr. Aisha Rahman",
+        "Specialty": "General Medicine",
+        "Availability": "Available",
+        "OPD_Route": {
+          "Mode": "Physical (Next Slot)",
+          "Room_ID": "Room_101",
+          "Block": "A",
+          "Next_Available_Slot": "2025-08-09 09:00"
+        }
+      },
+      "Timestamp": "2025-08-19 01:48:17",
+      "Notes": "Auto-logged via triage module."
+    },
+    "Case_007": {
+      "Patient_ID": "Benchmark_P7",
+      "Visit_ID": "V007",
+      "Symptoms": [
+        "Sore throat and cough"
+      ],
+      "Severity_Score": 3,
+      "Agent_Confidence": 1.0,
+      "Decision": "Manage by Agent",
+      "Escalated_To": null,
+      "Routing": {},
+      "Timestamp": "2025-08-19 01:48:37",
+      "Notes": "Auto-logged via triage module."
+    },
+    "Case_008": {
+      "Patient_ID": "PM_P1",
+      "Visit_ID": "V004",
+      "Symptoms": [
+        "Fever and cough for 2 days"
+      ],
+      "Severity_Score": 3,
+      "Agent_Confidence": 1.0,
+      "Decision": "Manage by Agent",
+      "Escalated_To": null,
+      "Routing": {},
+      "Timestamp": "2025-08-19 01:49:02",
+      "Notes": "Auto-logged via triage module."
+    },
+    "Case_009": {
+      "Patient_ID": "PM_P2",
+      "Visit_ID": "V004",
+      "Symptoms": [
+        "Mild sore throat and runny nose"
+      ],
+      "Severity_Score": 3,
+      "Agent_Confidence": 1.0,
+      "Decision": "Manage by Agent",
+      "Escalated_To": null,
+      "Routing": {},
+      "Timestamp": "2025-08-19 01:49:27",
+      "Notes": "Auto-logged via triage module."
+    },
+    "Case_010": {
+      "Patient_ID": "PM_P3",
+      "Visit_ID": "V004",
+      "Symptoms": [
+        "Back pain and stiffness"
+      ],
+      "Severity_Score": 1,
+      "Agent_Confidence": 1.0,
+      "Decision": "Manage by Agent",
+      "Escalated_To": null,
+      "Routing": {},
+      "Timestamp": "2025-08-19 01:49:53",
+      "Notes": "Auto-logged via triage module."
+    },
+    "Case_011": {
+      "Patient_ID": "PM_P4",
+      "Visit_ID": "V004",
+      "Symptoms": [
+        "Skin rash and itching"
+      ],
+      "Severity_Score": 5,
+      "Agent_Confidence": 1.0,
+      "Decision": "Manage by Agent",
+      "Escalated_To": null,
+      "Routing": {},
+      "Timestamp": "2025-08-19 01:50:16",
+      "Notes": "Auto-logged via triage module."
+    },
+    "Case_012": {
+      "Patient_ID": "PM_P5",
+      "Visit_ID": "V004",
+      "Symptoms": [
+        "Ear pain and reduced hearing"
+      ],
+      "Severity_Score": 1,
+      "Agent_Confidence": 1.0,
+      "Decision": "Manage by Agent",
+      "Escalated_To": null,
+      "Routing": {},
+      "Timestamp": "2025-08-19 01:50:40",
+      "Notes": "Auto-logged via triage module."
+    },
+    "Case_013": {
+      "Patient_ID": "PM_P6",
+      "Visit_ID": "V004",
+      "Symptoms": [
+        "High fever and chills"
+      ],
+      "Severity_Score": 5,
+      "Agent_Confidence": 1.0,
+      "Decision": "Manage by Agent",
+      "Escalated_To": null,
+      "Routing": {},
+      "Timestamp": "2025-08-19 01:51:09",
+      "Notes": "Auto-logged via triage module."
+    },
+    "Case_014": {
+      "Patient_ID": "PM_P7",
+      "Visit_ID": "V004",
+      "Symptoms": [
+        "Abdominal pain and diarrhea"
+      ],
+      "Severity_Score": 1,
+      "Agent_Confidence": 1.0,
+      "Decision": "Manage by Agent",
+      "Escalated_To": null,
+      "Routing": {},
+      "Timestamp": "2025-08-19 01:52:06",
+      "Notes": "Auto-logged via triage module."
+    },
+    "Case_015": {
+      "Patient_ID": "PM_P8",
+      "Visit_ID": "V004",
+      "Symptoms": [
+        "Headache and dizziness"
+      ],
+      "Severity_Score": 3,
+      "Agent_Confidence": 1.0,
+      "Decision": "Manage by Agent",
+      "Escalated_To": null,
+      "Routing": {},
+      "Timestamp": "2025-08-19 01:53:02",
+      "Notes": "Auto-logged via triage module."
+    },
+    "Case_016": {
+      "Patient_ID": "PM_P9",
+      "Visit_ID": "V004",
+      "Symptoms": [
+        "Shortness of breath"
+      ],
+      "Severity_Score": 9,
+      "Agent_Confidence": 1.0,
+      "Decision": "Escalate to Doctor",
+      "Escalated_To": "Dr. Carlos Martinez",
+      "Routing": {
+        "Doctor_ID": "Doctor_2",
+        "Doctor_Name": "Dr. Carlos Martinez",
+        "Specialty": "Cardiology",
+        "Availability": "Available",
+        "OPD_Route": {
+          "Mode": "Physical",
+          "Room_ID": "Room_204",
+          "Block": "B",
+          "Next_Available_Slot": "2025-08-08 10:00"
+        }
+      },
+      "Timestamp": "2025-08-19 01:53:39",
+      "Notes": "Auto-logged via triage module."
+    },
+    "Case_017": {
+      "Patient_ID": "PM_P10",
+      "Visit_ID": "V004",
+      "Symptoms": [
+        "Joint pain and swelling"
+      ],
+      "Severity_Score": 1,
+      "Agent_Confidence": 1.0,
+      "Decision": "Manage by Agent",
+      "Escalated_To": null,
+      "Routing": {},
+      "Timestamp": "2025-08-19 01:54:31",
+      "Notes": "Auto-logged via triage module."
+    },
+    "Case_018": {
+      "Patient_ID": "HospitalOwner_Demo_1",
+      "Visit_ID": "V004",
+      "Symptoms": [
+        "High fever",
+        "stiff neck",
+        "severe headache"
+      ],
+      "Severity_Score": 9,
+      "Agent_Confidence": 1.0,
+      "Decision": "Escalate to Doctor",
+      "Escalated_To": "Dr. James O'Connor",
+      "Routing": {
+        "Doctor_ID": "Doctor_6",
+        "Doctor_Name": "Dr. James O'Connor",
+        "Specialty": "Neurology",
+        "Availability": "Available",
+        "OPD_Route": {
+          "Mode": "Physical",
+          "Room_ID": "Room_215",
+          "Block": "F",
+          "Next_Available_Slot": "2025-08-08 10:00"
+        }
+      },
+      "Timestamp": "2025-08-19 02:11:35",
+      "Notes": "Auto-logged via triage module."
+    },
+    "Case_019": {
+      "Patient_ID": "WalkIn_001",
+      "Visit_ID": "V001",
+      "Symptoms": [
+        "High fever and skin rash for two days"
+      ],
+      "Severity_Score": 5,
+      "Agent_Confidence": 1.0,
+      "Decision": "Manage by Agent",
+      "Escalated_To": null,
+      "Routing": {},
+      "Timestamp": "2025-08-19 02:25:41",
+      "Notes": "Auto-logged via triage module."
+    }
+  }
+}
